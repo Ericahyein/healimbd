@@ -1530,5 +1530,16 @@
     "topicAngle": "treatment-response-log",
     "title": "[성남 다한증] 손수건을 찾는 횟수부터 활동 회피와 불편감까지, 치료 경과를 판단하는 기준",
     "slug": "seongnam-main-hyperhidrosis-treatment-response-log"
+  },
+  {
+    "publishDate": "2026-11-29T16:10:24.713+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "ibs",
+    "topicAngle": "bristol-stool-log",
+    "title": "[경기광주 과민성대장증후군] 대변 모양을 기록하면 과민성대장 증상 파악에 도움이 될까요",
+    "slug": "gyeonggi-gwangju-ibs-bristol-stool-log"
   }
 ]
