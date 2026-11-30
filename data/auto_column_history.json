@@ -1563,5 +1563,16 @@
     "topicAngle": "waking-before-alarm",
     "title": "[경기광주 불면증] 알람보다 너무 일찍 깨는 날이 반복될 때",
     "slug": "gyeonggi-gwangju-sleep-waking-before-alarm"
+  },
+  {
+    "publishDate": "2026-12-01T06:14:02.265+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "anxiety",
+    "topicAngle": "first-visit-anxiety-notes",
+    "title": "[판교 불안장애] 막연한 걱정도 진료의 단서가 될까? 불안의 반복 양상과 생활 변화를 살펴보는 법",
+    "slug": "bundang-pangyo-anxiety-first-visit-anxiety-notes"
   }
 ]
