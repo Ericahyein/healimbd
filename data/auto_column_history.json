@@ -1552,5 +1552,16 @@
     "topicAngle": "heat-dizziness",
     "title": "[판교 자율신경실조증] 더위 속 식은땀과 눈앞이 캄캄한 순간, 탈수보다 먼저 살필 혈압 변화",
     "slug": "bundang-pangyo-autonomic-heat-dizziness"
+  },
+  {
+    "publishDate": "2026-11-30T16:59:55.015+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "sleep",
+    "topicAngle": "waking-before-alarm",
+    "title": "[경기광주 불면증] 알람보다 너무 일찍 깨는 날이 반복될 때",
+    "slug": "gyeonggi-gwangju-sleep-waking-before-alarm"
   }
 ]
