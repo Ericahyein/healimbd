@@ -21,7 +21,7 @@
   {{ $conditionSlug := .File.ContentBaseName }}
   {{ $matchingPillar := or (not (isset $column.Params "condition_pillar")) (eq $column.Params.condition_pillar .RelPermalink) }}
   {{ if $matchingPillar }}
-    {{ range site.Data.local_condition_hubs }}
+    {{ range hugo.Data.local_condition_hubs }}
       {{ $region := . }}
       {{ $matches := hasPrefix $column.File.ContentBaseName .column_prefix }}
       {{ range .column_tags }}{{ if in ($column.Params.hashtags | default (slice)) . }}{{ $matches = true }}{{ end }}{{ end }}

@@ -4,8 +4,8 @@
 {{ $clinical := site.GetPage .Params.clinical_source }}
 {{ $condition := $clinical.Params.condition_name }}
 {{ $slug := $clinical.File.ContentBaseName }}
-{{ $profile := index site.Data.condition_local_profiles $slug }}
-{{ $guide := index site.Data.condition_patient_guides $slug }}
+{{ $profile := index hugo.Data.condition_local_profiles $slug }}
+{{ $guide := index hugo.Data.condition_patient_guides $slug }}
 {{ $related := partial "condition_related_posts.html" $clinical }}
 <div class="daegu-local-page">
   {{ partial "condition_editorial_hero.html" . }}

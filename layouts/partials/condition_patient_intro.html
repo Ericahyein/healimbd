@@ -1,8 +1,8 @@
 {{ $page := .page }}
 {{ $clinical := .clinical }}
 {{ $key := $clinical.Params.patient_guide_key | default $clinical.File.ContentBaseName }}
-{{ $guide := index site.Data.condition_patient_guides $key }}
-{{ $profile := index site.Data.condition_local_profiles $key }}
+{{ $guide := index hugo.Data.condition_patient_guides $key }}
+{{ $profile := index hugo.Data.condition_local_profiles $key }}
 {{ $info := site.Params.clinic_info }}
 {{ $local := eq $page.Type "condition-local" }}
 {{ $process := cond $local "local-process" "visit-process" }}

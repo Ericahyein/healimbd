@@ -4,7 +4,7 @@
 {{ $condition := site.GetPage (printf "/conditions/%s" .Params.condition_slug) }}
 {{ $hubSlug := .Params.local_condition_hub | default "yongin" }}
 {{ $hub := site.GetPage (printf "/areas/%s" $hubSlug) }}
-{{ $region := index (where site.Data.local_condition_hubs "slug" $hubSlug) 0 }}
+{{ $region := index (where hugo.Data.local_condition_hubs "slug" $hubSlug) 0 }}
 {{ $review := partial "condition_medical_review.html" . }}
 <article class="area-article area-local-condition">
   {{ partial "condition_editorial_hero.html" . }}
