@@ -29,7 +29,7 @@ route_sources:
   url: https://www.shinbundang.co.kr/dxline/dxline1.jsp
 hero_title: "<span class=\"hero-title-chunk\">수지에서</span> <span class=\"hero-title-chunk\">해아림한의원 분당점</span> <span class=\"hero-title-chunk\">오시는 길과 진료 안내</span>"
 hero_subtitle: "수지구청·성복·상현·죽전·동천에서 정자역까지 이어지는 이동 경로와<br class=\"pc-br\">관련 진료 정보를 한눈에 확인하실 수 있습니다."
-intro: "해아림한의원 분당점은 수지에 별도 지점을 두고 있지 않으며, 정자역 3번 출구 인근에 위치합니다. 이 페이지는 용인시 수지구에서 분당점 방문을 고려하는 분들이 신분당선과 수인분당선 이동 방법, 수지 관련 칼럼을 확인할 수 있도록 마련했습니다."
+intro: "해아림한의원 분당점은 정자역 3번 출구에서 도보 약 2분 거리에 있습니다. 이 페이지는 용인시 수지구에서 분당점 방문을 고려하는 분들이 신분당선과 수인분당선 이동 방법, 수지 관련 칼럼을 확인할 수 있도록 마련했습니다."
 districts:
   - "수지구청·풍덕천"
   - "성복·상현·동천"
