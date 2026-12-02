@@ -1596,5 +1596,16 @@
     "topicAngle": "school-assembly-fainting",
     "title": "[경기광주 미주신경성 실신] 학생이 조회나 행사 중 쓰러졌을 때 무엇을 확인할까요",
     "slug": "gyeonggi-gwangju-syncope-school-assembly-fainting"
+  },
+  {
+    "publishDate": "2026-12-03T06:35:30.650+09:00",
+    "geoId": "seongnam-bundang",
+    "displayRegion": "분당",
+    "parentRegion": "성남",
+    "regionType": "district",
+    "disease": "autonomic",
+    "topicAngle": "autonomic-visit-checklist",
+    "title": "[분당 자율신경실조증] 여러 자율신경 증상을 진료 전에 어떻게 정리할까요",
+    "slug": "seongnam-bundang-autonomic-autonomic-visit-checklist"
   }
 ]
