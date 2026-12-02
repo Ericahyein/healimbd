@@ -1585,5 +1585,16 @@
     "topicAngle": "mucus-stool",
     "title": "[분당 과민성대장증후군] 점액이 묻은 변과 체중 감소가 함께 나타날 때 염증성 장질환을 구분하는 기준",
     "slug": "seongnam-bundang-ibs-mucus-stool"
+  },
+  {
+    "publishDate": "2026-12-02T14:41:27.090+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "syncope",
+    "topicAngle": "school-assembly-fainting",
+    "title": "[경기광주 미주신경성 실신] 학생이 조회나 행사 중 쓰러졌을 때 무엇을 확인할까요",
+    "slug": "gyeonggi-gwangju-syncope-school-assembly-fainting"
   }
 ]
