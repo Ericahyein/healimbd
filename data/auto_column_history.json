@@ -1607,5 +1607,16 @@
     "topicAngle": "autonomic-visit-checklist",
     "title": "[분당 자율신경실조증] 여러 자율신경 증상을 진료 전에 어떻게 정리할까요",
     "slug": "seongnam-bundang-autonomic-autonomic-visit-checklist"
+  },
+  {
+    "publishDate": "2026-12-03T19:08:10.165+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "adhd",
+    "topicAngle": "emotional-outbursts",
+    "title": "[용인 ADHD] 계획이 바뀌면 화를 크게 내는 아이, ADHD와 함께 살펴볼 점",
+    "slug": "yongin-main-adhd-emotional-outbursts"
   }
 ]
