@@ -25,14 +25,39 @@ function prepareArticleKnowledge(knowledge, plan) {
       EDITORIAL_GUIDANCE,
       '현재 주제와 관계없는 질환이나 번아웃·어지럼증 설명을 분량을 위해 추가하지 마십시오. 공개 본문에 논문·기관 출처를 표시하지 마십시오.',
       '일반 의료정보의 검사·치료와 분당점에서 실제 제공하는 진료를 구분하십시오. HRV나 심박변이도 검사를 본원 검사로 안내하지 마십시오.',
-      '뉴로피드백·밸런싱·IM은 틱장애와 ADHD에서 평가 후 선택적으로 활용하며, 다른 질환의 본원 치료로 안내하지 마십시오. 정식 CBT·CBIT 제공 여부를 임의로 만들지 마십시오.',
+      '뉴로피드백·밸런싱·IM은 틱장애와 ADHD에서 평가 후 선택적으로 활용하며, 다른 질환의 본원 치료로 안내하지 마십시오. 분당점은 인지행동치료(CBT/CBT-I)를 제공하지 않습니다. 분당점의 평가·진료·맞춤 관리 안내에는 일반적 치료 선택지로도 언급하지 마십시오. 정식 CBIT 제공 여부를 임의로 만들지 마십시오.',
       '실제 검수자가 확인되지 않은 글에 원장 직접 작성, 개별 의학적 검수 완료, 검토 완료 또는 환자 상담 경험·내원 빈도를 만들어 쓰지 마십시오.'
     ])]
   };
 }
 
+const CBT_MENTION = /인지[\s·-]*행동[\s·-]*(?:치료|요법)|\bCBT(?:[\s\-–‑]*I)?\b|cognitive[\s-]+behaviou?ral[\s-]+therapy/i;
+const CLINIC_NAME = /해아림\s*한의원|분당점|본원|저희\s*한의원/;
+const CLINIC_CARE = /진료|치료|상담|평가|관리/;
+
+function hasClinicCbtMention(text) {
+  const headings = [];
+  for (const line of text.split(/\r?\n/)) {
+    const heading = line.match(/^\s{0,3}(#{1,6})[ \t]+(.+)/);
+    if (heading) {
+      const [, marks, title] = heading;
+      while (headings.length && headings.at(-1).level >= marks.length) headings.pop();
+      headings.push({
+        level: marks.length,
+        clinicCare: (CLINIC_NAME.test(title) && CLINIC_CARE.test(title)) ||
+          /상태\s*평가.*맞춤\s*관리/.test(title)
+      });
+    }
+    if (headings.some(section => section.clinicCare) && CBT_MENTION.test(line)) return true;
+  }
+  return false;
+}
+
 function checkClinicFacts(text, diseaseId) {
   const errors = [];
+  if (hasClinicCbtMention(String(text || ''))) {
+    errors.push('Clinic facts violation: 분당점의 평가·진료·맞춤 관리 안내에서 인지행동치료(CBT/CBT-I)를 제외하십시오.');
+  }
   const sentences = String(text || '').split(/[\n.!?。]+/);
   for (const sentence of sentences) {
     if (/(HRV|심박\s*변이도|자율신경\s*반응도)/i.test(sentence) &&

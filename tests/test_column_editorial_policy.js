@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { EDITORIAL_GUIDANCE, checkEditorialFraming } = require('../scripts/auto_column/editorial_policy');
-const { prepareArticleKnowledge } = require('../scripts/auto_column/medical_policy');
+const { prepareArticleKnowledge, checkClinicFacts } = require('../scripts/auto_column/medical_policy');
 const { loadMedicalKnowledge, generateArticleBody } = require('../scripts/auto_column/ai_generator');
 const { validateArticleContent, checkMedicationDiscontinuation } = require('../scripts/auto_column/content_validator');
 const { validateDraft, adapt } = require('../scripts/auto_column/telegram_delivery');
@@ -60,6 +60,16 @@ const regressions = require('./fixtures/column_editorial_regressions.json');
   assert(capturedPrompt.includes(EDITORIAL_GUIDANCE), 'real writer request must receive the policy');
   assert(!capturedPrompt.includes('한방 보조 요법'));
   const input = { title: '[분당 ADHD] 여러 지시를 들으면 빠뜨릴 때', summary: '여러 지시를 빠뜨리는 아이의 생활 양상과 필요한 평가를 설명합니다.', body: `${replacement}\n${'증상과 생활에서 불편한 점을 확인합니다. '.repeat(20)}`, geoId: 'seongnam-bundang', diseaseId: 'adhd', topicAngle: plan.topicAngle, knowledge };
+  // An external treatment must not read like an offering in the clinic section.
+  const clinicHeading = '## 해아림한의원 분당점의 상태 평가 및 1:1 맞춤 관리';
+  const sleepAssessment = '코골이 또는 수면 중 호흡 문제가 있으면 원인 평가를 의료진과 상의할 수 있습니다.';
+  assert.equal(checkClinicFacts(clinicHeading + '\n' + sleepAssessment, 'sleep').valid, true);
+  for (const name of ['인지행동치료', '인지 행동 치료', '인지·행동 요법', 'CBT', 'CBT-I', 'CBTI', 'Cognitive Behavioral Therapy']) {
+    const clinicBody = clinicHeading + '\n\n### 치료 선택지\n\n' + sleepAssessment + ' ' + name + '도 고려할 수 있습니다.';
+    assert.match(checkClinicFacts(clinicBody, 'sleep').errors.join('\n'), /인지행동치료/, name);
+    assert(validateArticleContent({ ...input, body: clinicBody, diseaseId: 'sleep' }).errors.some(e => e.includes('인지행동치료')), name);
+  }
+  assert.equal(checkClinicFacts(clinicHeading + '\n' + sleepAssessment + '\n\n## 일반 의료 정보\n\n인지행동치료(CBT-I)는 일반적인 치료 선택지입니다.', 'sleep').valid, true);
   const framingErrors = value => validateArticleContent(value).errors.filter(e => e.startsWith('Editorial framing'));
   assert.deepEqual(framingErrors(input), []);
   assert(framingErrors({ ...input, body: input.body + regressions.at(-1).text }).length > 0, 'production validator must reject the published ADHD regression');
