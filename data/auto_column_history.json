@@ -1629,5 +1629,16 @@
     "topicAngle": "sleep-next-day-anxiety",
     "title": "[성남 불면증] 오늘도 못 잘까 걱정되어 저녁부터 긴장될 때",
     "slug": "seongnam-main-sleep-sleep-next-day-anxiety"
+  },
+  {
+    "publishDate": "2026-12-05T01:53:38.141+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "anxiety",
+    "topicAngle": "schedule-overload",
+    "title": "[용인 불안장애] 일정이 많아지면 가슴이 답답하고 잠까지 흔들릴 때",
+    "slug": "yongin-main-anxiety-schedule-overload"
   }
 ]
