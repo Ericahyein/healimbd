@@ -17241,3 +17241,11 @@ body.philosophy-page .philosophy-page-section {
 .inquiry-archive-search label { font-size: 1rem; font-weight: 600; }
 .inquiry-archive-search input[type="search"] { flex: 1; min-width: 180px; padding: 12px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; }
 .inquiry-archive-search button { padding: 12px 20px; background: #0369A1; color: white; border: 0; border-radius: 8px; font: inherit; cursor: pointer; }
+
+/* Preserve the complete three-line layout on newly generated square columns. */
+body.blog-page .featured-thumb-wrap.square-thumbnail,
+body.blog-page .featured-thumb-wrap.square-thumbnail .featured-thumb-img,
+body.blog-page .brand-archive-thumb-wrap.square-thumbnail,
+body.blog-page .brand-archive-thumb-wrap.square-thumbnail .brand-archive-thumb-img {
+  aspect-ratio: 1 / 1 !important;
+}

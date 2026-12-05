@@ -48,6 +48,12 @@ jobs:
       - name: Install Dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Install Thumbnail Font
+        run: |
+          mkdir -p "$HOME/.local/share/fonts"
+          cp assets/fonts/BMDOHYEON_TTF.TTF "$HOME/.local/share/fonts/"
+          fc-cache -f "$HOME/.local/share/fonts"
+
       - name: Node.js Syntax Verification
         run: |
           echo "Checking JavaScript syntax..."
@@ -56,7 +62,7 @@ jobs:
       - name: Run Blog Featured Thumbnail Sync Regression Test
         run: node tests/test_blog_featured_thumbnail_sync.js
 
-      - name: Run Illustrated Column Thumbnail Regression Test
+      - name: Run Square Column Thumbnail Regression Test
         run: node tests/test_illustrated_column_thumbnails.js
 
       - name: Run Home SEO and Lazy Map Regression Test

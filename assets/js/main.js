@@ -4864,10 +4864,12 @@ function renderBlogArchive() {
     if (featThumbWrap) {
       featThumbWrap.href = featuredArticle.url;
       featThumbWrap.setAttribute('aria-label', featuredArticle.title);
+      featThumbWrap.classList.toggle('square-thumbnail', featuredArticle.thumbnailFormat === 'square');
     }
     const featThumbImg = document.getElementById('featured-thumb-img');
     if (featThumbImg) {
       syncFeaturedArticleThumbnail(featThumbImg, featuredArticle);
+      featThumbImg.setAttribute('height', featuredArticle.thumbnailFormat === 'square' ? '600' : '375');
     }
     const featCatBadge = document.getElementById('featured-cat-badge');
     if (featCatBadge) {
@@ -4929,7 +4931,7 @@ function renderBlogArchive() {
           <article class="brand-archive-item static-column-card" 
                    data-category="${item.category}"
                    onclick="location.href='${item.url}'">
-            <a href="${item.url}" class="brand-archive-thumb-wrap" aria-label="${item.title}">
+            <a href="${item.url}" class="brand-archive-thumb-wrap${item.thumbnailFormat === 'square' ? ' square-thumbnail' : ''}" aria-label="${item.title}">
               ${itemPictureOpen}
               <img src="${itemImgSrc}" alt="${item.title}" class="brand-archive-thumb-img" loading="lazy">
               ${itemPictureClose}
