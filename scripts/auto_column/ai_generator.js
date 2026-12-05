@@ -280,15 +280,15 @@ function getMedicalIllustrationMotif(diseaseId, diseaseName = '', topicAngleId =
 }
 
 function buildImagePrompt(diseaseId, diseaseName, topicAngleId = '', topicAngleFocus = '', ageGroup = 'mixed') {
-  const scenePrompt = buildImageScenePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup);
-  const motif = getMedicalIllustrationMotif(diseaseId, diseaseName, topicAngleId, topicAngleFocus);
-  return `${scenePrompt} Topic-specific medical motif: ${motif}. Article focus: ${topicAngleFocus || topicAngleId || diseaseName}. Unified visual system: sophisticated non-photorealistic semi-flat illustration with subtle depth, deep navy and clinic teal palette, muted aqua, restrained warm gold highlights, calm and trustworthy Korean medical editorial tone. Do not imitate a real patient, real person, specific artist, copyrighted character, or brand. No treatment result, no before-and-after, no cure implication, no graphic anatomy, no photorealism, no text, no letters, no logo, no watermark.`;
+  const scenePrompt = buildImageScenePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup)
+    .replace(/semi-flat /gi, '').replace(/illustration/gi, 'photograph');
+  return `${scenePrompt} Article focus: ${topicAngleFocus || topicAngleId || diseaseName}. A natural, realistic Korean medical lifestyle photograph with one subject, soft indoor daylight and a calm neutral home or work setting. Keep the person in the central area of a square crop, with no important subject near the edges. Do not imitate a real patient, real person, specific artist, copyrighted character, or brand. No treatment result, no before-and-after, no cure implication, no graphic anatomy, no text, no letters, no logo, no watermark.`;
 }
 
 function buildFallbackImagePrompt(diseaseId, diseaseName, topicAngleId = '', topicAngleFocus = '', ageGroup = 'mixed') {
-  const scenePrompt = buildFallbackImageScenePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup);
-  const motif = getMedicalIllustrationMotif(diseaseId, diseaseName, topicAngleId, topicAngleFocus);
-  return `${scenePrompt} Topic-specific medical motif: ${motif}. Unified visual system: non-photorealistic semi-flat medical editorial illustration, subtle depth, deep navy and clinic teal, muted aqua and restrained warm gold. Calm, neutral, non-distressing, no real patient, no treatment result, no graphic anatomy, no photorealism, no text, no letters, no logo, no watermark.`;
+  const scenePrompt = buildFallbackImageScenePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup)
+    .replace(/semi-flat /gi, '').replace(/illustration/gi, 'photograph');
+  return `${scenePrompt} A natural, realistic Korean medical lifestyle photograph with one subject centered in a square crop and soft indoor daylight. Calm, neutral, non-distressing, no real patient, no treatment result, no graphic anatomy, no text, no letters, no logo, no watermark.`;
 }
 
 /**
@@ -902,14 +902,14 @@ async function generateThumbnailCopy(plan, articleBody, apiKey, telemetry, retry
   }
 
   const prompt = `
-당신은 해아림한의원 16:10 좌측정렬 썸네일 카피라이터입니다.
-칼럼 본문을 바탕으로 썸네일 좌측에 배치될 3줄 한글 카피를 JSON으로 추출하세요.
+당신은 해아림한의원 정사각형 중앙정렬 썸네일 카피라이터입니다.
+칼럼 본문을 바탕으로 중앙에 배치될 3줄 한글 카피를 JSON으로 추출하세요.
 
-[좌측정렬 썸네일 디자인 원칙]
+[중앙정렬 썸네일 디자인 원칙]
 1. yellowText (1행 라인): 환자의 고민 훅 또는 상황 유발 문구 (1~8자 한글, 자연스러운 한국어 띄어쓰기 필수, 예: "잠은 드는데", "원인 모를", "갑자기 찾아오는", "나도 모르게")
 2. whiteText (2행 라인): 핵심 증상 또는 질문 (1~12자 한글, 자연스러운 한국어 띄어쓰기 필수, 예: "새벽마다 깬다면", "어지럼증·소화불량", "두근거림·숨막힘")
-3. greenText (3행 라인): 핵심 질환명 (1~8자 한글, 반드시 '${targetDisease}', 썸네일 내 유일한 강조 액센트 컬러 단어)
-4. 본문 문장은 중앙정렬이 아닌 좌측정렬(왼쪽 맞춤)로 배치되므로, 좌측 흐름이 자연스럽고 직관적인 2~3줄로 작성하십시오.
+3. greenText (3행 라인): 핵심 질환명 (1~8자 한글, 반드시 '${targetDisease}')
+4. 노랑·흰색·연두색 세 줄이 중앙정렬되므로, 짧고 직관적으로 작성하십시오.
 5. 지역명(${plan.geo.displayName}, 성남, 분당, 판교, 용인, 경기광주)은 3개 문구 어디에도 절대 포함하지 마십시오.
 6. "나도모르게", "눈깜빡임·헛기침"처럼 띄어쓰기를 무시하고 붙여 쓰지 마십시오. 반드시 올바른 맞춤법/띄어쓰기를 준수하십시오.
 7. [주제 앵글(Topic Angle) 일치 필수 원칙]
@@ -992,7 +992,7 @@ async function generateBackgroundImage(diseaseId, diseaseName, topicAngleId, top
 
   const basePrimary = buildImagePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup);
   const baseFallback = buildFallbackImagePrompt(diseaseId, diseaseName, topicAngleId, topicAngleFocus, ageGroup);
-  const compositionRule = " Composition rule: The main person or subject MUST be naturally positioned on the RIGHT side of the frame (right 40-50%), leaving clean, uncluttered negative space on the LEFT side (left 50-60%) for typographic text overlay. Do NOT place or center the face/subject in the middle or left. Strictly no text, no letters, no watermark, no logo.";
+  const compositionRule = " Composition rule: One subject naturally centered in the frame, with face and key details inside the central square crop. The centrally overlaid Korean headline will cover the middle of the image. Strictly no text, no letters, no watermark, no logo.";
   const primaryPrompt = `${basePrimary}${compositionRule}`;
   const fallbackPrompt = `${baseFallback}${compositionRule}`;
 

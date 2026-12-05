@@ -83,8 +83,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y fonts-noto-cjk fonts-nanum fontconfig
-          sudo fc-cache -f -v
-          fc-match "Noto Sans CJK KR"
+          mkdir -p "$HOME/.local/share/fonts"
+          cp assets/fonts/BMDOHYEON_TTF.TTF "$HOME/.local/share/fonts/"
+          fc-cache -f "$HOME/.local/share/fonts"
+          fc-match "BM DoHyeon"
 
       - name: Execute Doctor Column Pipeline
         env:

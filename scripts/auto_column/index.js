@@ -599,7 +599,7 @@ async function runAutoColumnPipeline(options = {}) {
   }
 
   // 5. Generate Thumbnail & Composite (ONLY REACHED AFTER 100% VALIDATION PASS)
-  console.log('\n[5/6] Validation passed. Generating background image & compositing 16:10 column-list thumbnail...');
+  console.log('\n[5/6] Validation passed. Generating background image & compositing square column thumbnail...');
   if (totalImageGenCount >= MAX_TOTAL_IMAGE_GENS) {
     throw new Error(`Fatal: Image generation ceiling exceeded (${MAX_TOTAL_IMAGE_GENS}). Halting pipeline (Fail-Closed).`);
   }
@@ -648,6 +648,7 @@ search_intent: "long_tail_column"
 condition_pillar: "${(getConditionPageForCategory(winningPlan.disease.category) || {}).url || ''}"
 article_review_status: "source_based"
 image: "${thumbRelativePath}"
+thumbnail_format: "square"
 summary: "${(winningOutline.summary || '').replace(/"/g, '\\"')}"
 hashtags:
 ${hashtagsYaml}

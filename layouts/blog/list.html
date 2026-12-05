@@ -86,8 +86,8 @@
                    id="featured-article-element"
                    data-category="{{ $featured.Params.category }}"
                    onclick="location.href='{{ $featured.RelPermalink }}'">
-            <!-- Left Large Thumbnail (~55% width, clean 16:10 ratio, cover fit) -->
-            <a href="{{ $featured.RelPermalink }}" class="featured-thumb-wrap" aria-label="{{ $featured.Title }}">
+            <!-- New square thumbnails keep their full headline; older cards keep their original ratio. -->
+            <a href="{{ $featured.RelPermalink }}" class="featured-thumb-wrap{{ if eq $featured.Params.thumbnail_format "square" }} square-thumbnail{{ end }}" aria-label="{{ $featured.Title }}">
               <picture id="featured-thumb-picture">
               {{ if not (hasPrefix $featuredThumb "http") }}
                 {{ $cleanThumb := strings.TrimPrefix "/" $featuredThumb }}
@@ -97,10 +97,10 @@
                 {{ if fileExists (printf "static/%s" $webp) }}
                 <picture>
                   <source srcset="{{ $webp | relURL }}" type="image/webp">
-                  <img src="{{ $cleanThumb | relURL }}" alt="{{ $featured.Title }}" class="featured-thumb-img" id="featured-thumb-img" loading="eager" fetchpriority="high" decoding="async" width="600" height="375">
+                  <img src="{{ $cleanThumb | relURL }}" alt="{{ $featured.Title }}" class="featured-thumb-img" id="featured-thumb-img" loading="eager" fetchpriority="high" decoding="async" width="600" height="{{ if eq $featured.Params.thumbnail_format "square" }}600{{ else }}375{{ end }}">
                 </picture>
                 {{ else }}
-                <img src="{{ $cleanThumb | relURL }}" alt="{{ $featured.Title }}" class="featured-thumb-img" id="featured-thumb-img" loading="eager" fetchpriority="high" decoding="async" width="600" height="375">
+                <img src="{{ $cleanThumb | relURL }}" alt="{{ $featured.Title }}" class="featured-thumb-img" id="featured-thumb-img" loading="eager" fetchpriority="high" decoding="async" width="600" height="{{ if eq $featured.Params.thumbnail_format "square" }}600{{ else }}375{{ end }}">
                 {{ end }}
               {{ else }}
                 <img src="{{ $featuredThumb | relURL }}" alt="{{ $featured.Title }}" class="featured-thumb-img" id="featured-thumb-img" loading="eager" fetchpriority="high" decoding="async">
@@ -159,8 +159,8 @@
           <article class="brand-archive-item static-column-card"
                    data-category="{{ .Params.category }}"
                    onclick="location.href='{{ .RelPermalink }}'">
-            <!-- Top Thumbnail (100% width, 16:10 ratio, clean canvas placement) -->
-            <a href="{{ .RelPermalink }}" class="brand-archive-thumb-wrap" aria-label="{{ .Title }}">
+            <!-- Square treatment applies only to new generated columns. -->
+            <a href="{{ .RelPermalink }}" class="brand-archive-thumb-wrap{{ if eq .Params.thumbnail_format "square" }} square-thumbnail{{ end }}" aria-label="{{ .Title }}">
               {{ if not (hasPrefix $archiveThumb "http") }}
                 {{ $cleanThumb := strings.TrimPrefix "/" $archiveThumb }}
                 {{ $ext := path.Ext $cleanThumb }}
@@ -169,10 +169,10 @@
                 {{ if fileExists (printf "static/%s" $webp) }}
                 <picture>
                   <source srcset="{{ $webp | relURL }}" type="image/webp">
-                  <img src="{{ $cleanThumb | relURL }}" alt="{{ .Title }}" class="brand-archive-thumb-img" loading="lazy" decoding="async" width="400" height="250">
+                  <img src="{{ $cleanThumb | relURL }}" alt="{{ .Title }}" class="brand-archive-thumb-img" loading="lazy" decoding="async" width="400" height="{{ if eq .Params.thumbnail_format "square" }}400{{ else }}250{{ end }}">
                 </picture>
                 {{ else }}
-                <img src="{{ $cleanThumb | relURL }}" alt="{{ .Title }}" class="brand-archive-thumb-img" loading="lazy" decoding="async" width="400" height="250">
+                <img src="{{ $cleanThumb | relURL }}" alt="{{ .Title }}" class="brand-archive-thumb-img" loading="lazy" decoding="async" width="400" height="{{ if eq .Params.thumbnail_format "square" }}400{{ else }}250{{ end }}">
                 {{ end }}
               {{ else }}
                 <img src="{{ $archiveThumb | relURL }}" alt="{{ .Title }}" class="brand-archive-thumb-img" loading="lazy" decoding="async">
@@ -236,6 +236,7 @@
             "author": {{ $p.Params.author | default "손지웅 대표원장" }},
             "summary": {{ $p.Params.summary }},
             "thumbnail": {{ $thumbImg | relURL }},
+            "thumbnailFormat": {{ $p.Params.thumbnail_format | default "landscape" }},
             "thumbnailWebp": {{ $thumbWebp }},
             "image": {{ $thumbImg | relURL }}
           }

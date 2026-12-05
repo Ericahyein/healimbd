@@ -3,65 +3,51 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const sharp = require('sharp');
-
 const {
-  THUMBNAIL_WIDTH,
-  THUMBNAIL_HEIGHT,
-  DISEASE_ACCENT_COLOR,
-  generateSvgOverlay,
-  compositeThumbnail
+  THUMBNAIL_WIDTH, THUMBNAIL_HEIGHT, FONT_PATH,
+  YELLOW_COLOR, WHITE_COLOR, GREEN_COLOR, generateSvgOverlay, compositeThumbnail
 } = require('../scripts/auto_column/thumbnail_engine');
-const {
-  buildImagePrompt,
-  buildFallbackImagePrompt
-} = require('../scripts/auto_column/ai_generator');
+const { buildImagePrompt, buildFallbackImagePrompt } = require('../scripts/auto_column/ai_generator');
 
 async function run() {
-  assert.strictEqual(THUMBNAIL_WIDTH, 1200);
-  assert.strictEqual(THUMBNAIL_HEIGHT, 750);
-  assert.strictEqual(THUMBNAIL_WIDTH / THUMBNAIL_HEIGHT, 16 / 10, 'Output must match the live column-list aspect ratio');
+  assert.deepStrictEqual([THUMBNAIL_WIDTH, THUMBNAIL_HEIGHT], [1024, 1024]);
+  assert(fs.existsSync(FONT_PATH), 'The supplied BM DoHyeon font must be bundled');
+  const svg = generateSvgOverlay('가슴 두근거림', '호흡곤란·불안감', '공황장애');
+  assert(svg.includes("font-family:'BM DoHyeon'"));
+  for (const color of [YELLOW_COLOR, WHITE_COLOR, GREEN_COLOR]) assert(svg.includes(`fill="${color}"`));
+  assert(svg.includes('text-anchor:middle'));
+  assert(svg.includes('stroke="#000000"'));
+  assert(svg.includes('stroke="#31BF38"'));
+  assert(svg.includes('AI 활용'));
+  assert(!svg.includes('성남 공황장애'));
 
-  const svg = generateSvgOverlay('출근길 복통', '긴장하면 화장실', '과민성대장증후군');
-  assert(svg.includes(`fill: ${DISEASE_ACCENT_COLOR}`), 'Disease label must use the fixed bright-yellow accent');
-  assert(svg.includes('AI 활용'), 'Thumbnail must include the small AI usage label');
-  assert(!svg.includes('성남 과민성대장증후군'), 'Thumbnail disease label must not contain a regional prefix');
+  const prompt = buildImagePrompt('panic', '공황장애', 'palpitation', '갑자기 숨이 막히고 심장이 뛸 때', 'adult');
+  assert(prompt.includes('photograph') && prompt.includes('Korean adult'));
+  assert(prompt.includes('central area of a square crop'));
+  assert(prompt.includes('갑자기 숨이 막히고 심장이 뛸 때'));
+  const childPrompt = buildFallbackImagePrompt('tic', '틱장애', 'school-stress', '학교 스트레스', 'child');
+  assert(childPrompt.includes('Korean school-age child'));
+  assert(childPrompt.includes('photograph'));
 
-  const ibsPrompt = buildImagePrompt('ibs', '과민성대장증후군', 'commute-urgency', '출근길 긴장과 화장실 불안', 'adult');
-  assert(ibsPrompt.includes('semi-flat medical editorial illustration'), 'Primary prompt must require medical editorial illustration');
-  assert(ibsPrompt.includes('brain-to-intestine neural connection'), 'IBS prompt must include a topic-specific brain-gut motif');
-  assert(ibsPrompt.includes('출근길 긴장과 화장실 불안'), 'Prompt must incorporate the current article focus');
-  assert(ibsPrompt.includes('no photorealism'), 'Primary prompt must explicitly forbid photorealism');
-
-  const panicPrompt = buildImagePrompt('panic', '공황장애', 'palpitation', '갑자기 숨이 막히고 심장이 뛸 때', 'adult');
-  assert(panicPrompt.includes('heartbeat line and breathing rings'), 'Panic prompt must include its own topic-specific motif');
-  assert.notStrictEqual(ibsPrompt, panicPrompt, 'Every article topic must produce a distinct illustration prompt');
-
-  const fallbackPrompt = buildFallbackImagePrompt('tic', '틱장애', 'school-stress', '학교 스트레스 때 심해지는 틱', 'child');
-  assert(fallbackPrompt.includes('semi-flat medical editorial illustration'), 'Fallback must preserve the illustration visual system');
-  assert(fallbackPrompt.includes('no photorealism'), 'Fallback must not revert to photography');
-
-  const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'healim-thumb-test-'));
-  const jpgPath = path.join(tempDir, 'sample.jpg');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'healim-square-thumb-'));
   try {
+    const jpg = path.join(dir, 'sample.jpg');
     await compositeThumbnail({
-      outputPath: jpgPath,
-      yellowText: '출근길 복통',
-      whiteText: '긴장하면 화장실',
-      greenText: '과민성대장증후군'
+      outputPath: jpg,
+      yellowText: '가슴 두근거림', whiteText: '호흡곤란·불안감', greenText: '공황장애'
     });
-
-    const jpgMeta = await sharp(jpgPath).metadata();
-    const webpMeta = await sharp(jpgPath.replace(/\.jpg$/i, '.webp')).metadata();
-    assert.deepStrictEqual([jpgMeta.width, jpgMeta.height, jpgMeta.format], [1200, 750, 'jpeg']);
-    assert.deepStrictEqual([webpMeta.width, webpMeta.height, webpMeta.format], [1200, 750, 'webp']);
+    const image = sharp(jpg);
+    const webp = sharp(jpg.replace(/\.jpg$/, '.webp'));
+    assert.deepStrictEqual([(await image.metadata()).width, (await image.metadata()).height], [1024, 1024]);
+    assert.strictEqual((await webp.metadata()).format, 'webp');
+    const framePixel = await image.extract({ left: 15, top: 15, width: 1, height: 1 }).raw().toBuffer();
+    assert(framePixel[1] > framePixel[0] * 2 && framePixel[1] > framePixel[2] * 2,
+      'green frame should be visible at the reference inset');
+    const longLine = generateSvgOverlay('짧은 문구', '과민성대장증후군 증상에 대한 질문', '과민성대장증후군');
+    assert(/font-size="5\d"/.test(longLine), 'long lines should shrink to fit the safe width');
   } finally {
-    fs.rmSync(tempDir, { recursive: true, force: true });
+    fs.rmSync(dir, { recursive: true, force: true });
   }
-
-  console.log('✅ Illustrated column thumbnails: unique topic art, fixed typography, AI label, and live 16:10 JPG/WebP ratio verified.');
+  console.log('✅ Square DoHyeon column thumbnail JPG/WebP, layout, and photo prompt verified.');
 }
-
-run().catch(error => {
-  console.error(error);
-  process.exit(1);
-});
+run().catch(error => { console.error(error); process.exit(1); });
