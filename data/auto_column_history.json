@@ -1640,5 +1640,16 @@
     "topicAngle": "schedule-overload",
     "title": "[용인 불안장애] 일정이 많아지면 가슴이 답답하고 잠까지 흔들릴 때",
     "slug": "yongin-main-anxiety-schedule-overload"
+  },
+  {
+    "publishDate": "2026-12-05T16:31:21.335+09:00",
+    "geoId": "seongnam-bundang",
+    "displayRegion": "분당",
+    "parentRegion": "성남",
+    "regionType": "district",
+    "disease": "tic",
+    "topicAngle": "premonitory-urge",
+    "title": "[분당 틱장애] 틱이 나오기 전 몸이 불편하다고 할 때 어떻게 이해할까요",
+    "slug": "seongnam-bundang-tic-premonitory-urge"
   }
 ]
