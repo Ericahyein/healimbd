@@ -1662,5 +1662,16 @@
     "topicAngle": "first-syncope-evaluation",
     "title": "[판교 미주신경성 실신] 처음 쓰러진 뒤 금방 회복했어도 진료가 필요한가요",
     "slug": "bundang-pangyo-syncope-first-syncope-evaluation"
+  },
+  {
+    "publishDate": "2026-12-06T16:18:36.937+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "autonomic",
+    "topicAngle": "dyspepsia-nausea-stress",
+    "title": "[용인 신경성 소화불량] 긴장하면 메스껍고 소화가 안 될 때 자율신경 문제일까요",
+    "slug": "yongin-main-functional-dyspepsia-dyspepsia-nausea-stress"
   }
 ]
