@@ -1673,5 +1673,16 @@
     "topicAngle": "dyspepsia-nausea-stress",
     "title": "[용인 신경성 소화불량] 긴장하면 메스껍고 소화가 안 될 때 자율신경 문제일까요",
     "slug": "yongin-main-functional-dyspepsia-dyspepsia-nausea-stress"
+  },
+  {
+    "publishDate": "2026-12-07T01:59:12.620+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "adhd",
+    "topicAngle": "adolescent-planning",
+    "title": "[판교 ADHD] 중학생이 과제와 시험 일정을 스스로 관리하기 어려울 때",
+    "slug": "bundang-pangyo-adhd-adolescent-planning"
   }
 ]
