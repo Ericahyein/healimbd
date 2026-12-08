@@ -1717,5 +1717,16 @@
     "topicAngle": "nocturnal-panic",
     "title": "[용인 공황장애] 자다가 갑자기 숨이 막히고 심장이 빨라져 깰 때",
     "slug": "yongin-main-panic-nocturnal-panic"
+  },
+  {
+    "publishDate": "2026-12-09T05:16:10.305+09:00",
+    "geoId": "seongnam-bundang",
+    "displayRegion": "분당",
+    "parentRegion": "성남",
+    "regionType": "district",
+    "disease": "sleep",
+    "topicAngle": "caffeine-sleep-log",
+    "title": "[분당 불면증] 카페인 섭취와 잠드는 시간을 함께 기록하는 방법",
+    "slug": "seongnam-bundang-sleep-caffeine-sleep-log"
   }
 ]
