@@ -1706,5 +1706,16 @@
     "topicAngle": "perfectionism-delay",
     "title": "[성남 불안장애] 완벽하게 해야 한다는 생각 때문에 일을 시작하지 못할 때",
     "slug": "seongnam-main-anxiety-perfectionism-delay"
+  },
+  {
+    "publishDate": "2026-12-08T19:50:02.195+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "panic",
+    "topicAngle": "nocturnal-panic",
+    "title": "[용인 공황장애] 자다가 갑자기 숨이 막히고 심장이 빨라져 깰 때",
+    "slug": "yongin-main-panic-nocturnal-panic"
   }
 ]
