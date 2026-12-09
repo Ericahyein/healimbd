@@ -1728,5 +1728,16 @@
     "topicAngle": "caffeine-sleep-log",
     "title": "[분당 불면증] 카페인 섭취와 잠드는 시간을 함께 기록하는 방법",
     "slug": "seongnam-bundang-sleep-caffeine-sleep-log"
+  },
+  {
+    "publishDate": "2026-12-09T20:06:40.983+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "tic",
+    "topicAngle": "sibling-family-response",
+    "title": "[용인 틱장애] 형제자매가 틱을 따라 하거나 지적할 때 가족은 어떻게 대응할까요",
+    "slug": "yongin-main-tic-sibling-family-response"
   }
 ]
