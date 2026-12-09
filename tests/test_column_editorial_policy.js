@@ -2,7 +2,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const { EDITORIAL_GUIDANCE, checkEditorialFraming } = require('../scripts/auto_column/editorial_policy');
-const { prepareArticleKnowledge, checkClinicFacts } = require('../scripts/auto_column/medical_policy');
+const { prepareArticleKnowledge, checkClinicFacts, firstVisitGuidance } = require('../scripts/auto_column/medical_policy');
 const { loadMedicalKnowledge, generateArticleBody } = require('../scripts/auto_column/ai_generator');
 const { validateArticleContent, checkMedicationDiscontinuation } = require('../scripts/auto_column/content_validator');
 const { validateDraft, adapt } = require('../scripts/auto_column/telegram_delivery');
@@ -62,6 +62,26 @@ const regressions = require('./fixtures/column_editorial_regressions.json');
   const input = { title: '[분당 ADHD] 여러 지시를 들으면 빠뜨릴 때', summary: '여러 지시를 빠뜨리는 아이의 생활 양상과 필요한 평가를 설명합니다.', body: `${replacement}\n${'증상과 생활에서 불편한 점을 확인합니다. '.repeat(20)}`, geoId: 'seongnam-bundang', diseaseId: 'adhd', topicAngle: plan.topicAngle, knowledge };
   // An external treatment must not read like an offering in the clinic section.
   const clinicHeading = '## 해아림한의원 분당점의 상태 평가 및 1:1 맞춤 관리';
+  const clinicAssessment = id => `${clinicHeading}\n\n${firstVisitGuidance(id)} 검사 하나만으로 진단하지 않습니다.`;
+  const firstVisitErrors = (body, diseaseId, summary = '') => validateArticleContent({
+    ...input, body, diseaseId, summary, requireCurrentFirstVisit: true
+  }).errors.filter(e => e.startsWith('Initial visit facts:'));
+  for (const diseaseId of ['sleep', 'adhd', 'tic']) {
+    const guidance = prepareArticleKnowledge(loadMedicalKnowledge(diseaseId), { disease: { id: diseaseId } }).evaluationGuidance;
+    assert(guidance.startsWith(firstVisitGuidance(diseaseId)));
+    assert.equal(guidance.includes('주의집중력검사·충동성검사'), diseaseId !== 'sleep');
+    assert.deepEqual(firstVisitErrors(clinicAssessment(diseaseId), diseaseId), []);
+  }
+  assert(capturedPrompt.includes(firstVisitGuidance('adhd')), 'real writer request includes ADHD first-visit facts');
+  assert(capturedPrompt.includes('위 검사 안내의 초진 문장을 그대로 사용하십시오'));
+  const oldCopy = '필요에 따라 뇌인지검사, 뇌기능검사, 정서심리검사를 참고로 활용할 수 있으나, 모든 검사를 일률적으로 시행하지 않습니다.';
+  assert(firstVisitErrors(`${clinicHeading}\n\n${oldCopy}`, 'sleep').length > 0);
+  assert(firstVisitErrors(`${clinicAssessment('sleep')} ${oldCopy}`, 'sleep').some(e => e.includes('선택 검사')));
+  assert(firstVisitErrors(`${clinicAssessment('sleep')} 주의집중력·충동성 검사도 초진에 진행합니다.`, 'sleep').some(e => e.includes('칼럼에서만')));
+  assert(firstVisitErrors(clinicAssessment('sleep'), 'sleep', '초진에 충동성 검사도 시행합니다.').length > 0);
+  assert(firstVisitErrors(clinicAssessment('sleep'), 'adhd').length > 0, 'the two ADHD add-ons cannot be omitted');
+  assert.deepEqual(firstVisitErrors(`${clinicAssessment('tic')} 평가 후 필요에 따라 뉴로피드백 훈련을 고려할 수 있습니다.`, 'tic'), []);
+  assert.deepEqual(firstVisitErrors(`${clinicAssessment('sleep')} 필요에 따라 수면다원검사를 위해 의뢰합니다.`, 'sleep'), []);
   const sleepAssessment = '코골이 또는 수면 중 호흡 문제가 있으면 원인 평가를 의료진과 상의할 수 있습니다.';
   assert.equal(checkClinicFacts(clinicHeading + '\n' + sleepAssessment, 'sleep').valid, true);
   for (const name of ['인지행동치료', '인지 행동 치료', '인지·행동 요법', 'CBT', 'CBT-I', 'CBTI', 'Cognitive Behavioral Therapy']) {

@@ -1,7 +1,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { CLINIC_EVALUATION, checkClinicFacts, prepareArticleKnowledge } = require('../scripts/auto_column/medical_policy');
+const { firstVisitGuidance, checkClinicFacts, prepareArticleKnowledge } = require('../scripts/auto_column/medical_policy');
 const { validateArticleContent } = require('../scripts/auto_column/content_validator');
 
 const root = path.join(__dirname, '..');
@@ -25,7 +25,7 @@ for (const symptom of ['회복되지', '가슴 통증', '운동하는 도중', '
 assert(emergency.includes(kdca) && emergency.includes(nhs), 'claims need relevant sources in the explanation');
 assert(!emergency.includes('1분') && !emergency.includes('순환기내과'), 'an unresponsive person may not be told to wait or book outpatient care');
 assert(followup.includes('처음 의식을 잃었거나') && followup.includes('가족력'));
-assert(body.includes(CLINIC_EVALUATION));
+assert(body.includes('검사 하나로 질환이나 원인을 확정하지 않으며'));
 assert(body.includes('이러한 참고 검사는 실신 원인을 확진하거나 심전도, 기립성 혈압, 심장·신경계 평가를 대신하지 않습니다'));
 assert(condition.includes('어지럼 원인을 확진하거나 전정기능검사·영상검사·심장 평가를 대신하지 않습니다'));
 assert(condition.includes('심전도 등 필요한 원인 평가를 대신하지 않습니다'));
@@ -37,10 +37,10 @@ assert(records.includes('본인의 기억과 구분'));
 const recordRows = records.split('\n').filter(line => /^\|/.test(line) && !/^\|[-\s|]+\|$/.test(line)).slice(1);
 assert.strictEqual(recordRows.length, 7);
 assert(records.includes('기록보다 119 도움과 안전 확보가 우선'));
-assert(knowledge.evaluationGuidance.startsWith(CLINIC_EVALUATION));
 assert(knowledge.specificRules.some(rule => rule.includes('즉시 119') && rule.includes('급성 신호 없이 회복')));
 assert(knowledge.specificRules.some(rule => rule.includes('모름·미확인') && rule.includes('목격자')));
 const prepared = prepareArticleKnowledge(knowledge, { topicAngle: { id: 'subway-dizziness' } });
+assert(prepared.evaluationGuidance.startsWith(firstVisitGuidance('syncope')));
 assert(prepared.evidenceNotes.some(note => note.sourceUrl === kdca && note.sourceVerified && note.productionUsable));
 const validation = validateArticleContent({ title: markdown.match(/^title: "(.+)"/m)[1], summary: markdown.match(/^summary: "(.+)"/m)[1], category: 'syncope', body, diseaseId: 'syncope', geoId: 'seongnam-main', titleDisease: '미주신경성 실신', topicAngle: { id: 'subway-dizziness' }, knowledge: prepared, requireVerifiedSources: true });
 assert.deepStrictEqual(validation.errors.filter(error => /verified medical sources|Topic evidence|explanation|Clinic facts/.test(error)), []);

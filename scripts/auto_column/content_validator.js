@@ -3,7 +3,7 @@ const path = require('path');
 const geoHierarchy = require('./geo_hierarchy.json');
 const diseaseTaxonomy = require('./disease_taxonomy.json');
 const { isInternalUrlValid, getConditionPageForCategory } = require('./internal_linker');
-const { selectEvidenceNotes, checkClinicFacts } = require('./medical_policy');
+const { selectEvidenceNotes, checkClinicFacts, checkFirstVisitFacts } = require('./medical_policy');
 const { checkEditorialFraming } = require('./editorial_policy');
 const { checkPublicCitations } = require('./citation_policy');
 
@@ -1241,6 +1241,7 @@ function validateArticleContent(articleData, options = {}) {
     requireConditionPillar = false,
     requireVerifiedSources = false,
     requireCitationFree = false,
+    requireCurrentFirstVisit = false,
     history = [],
     blogDir
   } = articleData;
@@ -1300,6 +1301,7 @@ function validateArticleContent(articleData, options = {}) {
   const fullText = `${title}\n${summary}\n${body}\n${hashtags.join(' ')}\n${keywords.join(' ')}`;
   errors.push(...checkEditorialFraming(`${title}\n${summary}\n${body}`).errors);
   errors.push(...checkClinicFacts(fullText, diseaseId).errors);
+  if (requireCurrentFirstVisit) errors.push(...checkFirstVisitFacts(body, summary, diseaseId));
   for (const { pattern, reason } of GLOBAL_BANNED_MEDICAL_PATTERNS) {
     if (pattern.test(fullText)) {
       errors.push(`Medical safety violation: ${reason} (Matched: ${pattern})`);

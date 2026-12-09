@@ -484,6 +484,7 @@ async function runAutoColumnPipeline(options = {}) {
       knowledge,
       requireConditionPillar: true,
       requireCitationFree: true,
+      requireCurrentFirstVisit: true,
       history
     });
 

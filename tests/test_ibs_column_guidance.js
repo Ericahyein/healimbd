@@ -1,7 +1,7 @@
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
-const { CLINIC_EVALUATION, checkClinicFacts, prepareArticleKnowledge } = require('../scripts/auto_column/medical_policy');
+const { firstVisitGuidance, checkClinicFacts, prepareArticleKnowledge } = require('../scripts/auto_column/medical_policy');
 const { validateArticleContent } = require('../scripts/auto_column/content_validator');
 const { checkEditorialFraming } = require('../scripts/auto_column/editorial_policy');
 
@@ -22,7 +22,8 @@ const visit = section('분당점 위치와 예약 안내');
 assert(records && clinic && warnings && visit);
 assert(body.includes('모든 환자가 내시경을 받아야 하는 것은 아니며'));
 assert(body.includes('내시경이 정상이라는 사실만으로 과민성대장증후군을 진단하지도 않습니다'));
-assert(clinic.includes(CLINIC_EVALUATION));
+// This checks the unchanged historical article, not current publisher copy.
+assert(clinic.includes('검사 하나로 질환이나 원인을 확정하지 않으며'));
 assert(clinic.includes('염증성 장질환, 감염이나 암을 확인하는 소화기 검사를 대신하지 않습니다'));
 assert(condition.includes('염증성 장질환, 감염이나 암을 확인하는 검사를 대신하지 않습니다'));
 assert(checkClinicFacts(body, 'ibs').valid);
@@ -50,9 +51,9 @@ assert(condition.includes(`featured_column: "/blog/${slug}/"`));
 assert(markdown.includes('date: 2026-09-26T22:00:03.424+09:00'));
 assert(new Date(markdown.match(/^lastmod: (.+)$/m)[1]) > new Date('2026-10-02T16:50:00+09:00'), 'content refresh must update modification time while preserving original publication date');
 assert(markdown.includes('article_review_status: "source_based"') && !markdown.includes('medical_information_reviewer:'));
-assert(knowledge.evaluationGuidance.startsWith(CLINIC_EVALUATION));
 for (const rule of ['내시경 정상만으로', '음식과 증상의 시간 관계', '기존 처방약을 임의로 중단', '재도입', '한약·침구 치료 효과의 근거']) assert(knowledge.specificRules.some(item => item.includes(rule)));
-const prepared = prepareArticleKnowledge(knowledge, { topicAngle: { id: 'morning-diarrhea' } });
+const prepared = prepareArticleKnowledge(knowledge, { disease: { id: 'ibs' }, topicAngle: { id: 'morning-diarrhea' } });
+assert(prepared.evaluationGuidance.startsWith(firstVisitGuidance('ibs')));
 for (const source of ['symptoms-causes', 'diagnosis', 'treatment', 'eating-diet-nutrition']) assert(prepared.evidenceNotes.some(note => note.sourceUrl === sourceBase + source && note.sourceVerified && note.productionUsable));
 const validation = validateArticleContent({ title: markdown.match(/^title: "(.+)"/m)[1], summary: markdown.match(/^summary: "(.+)"/m)[1], category: 'ibs', body, diseaseId: 'ibs', geoId: 'seongnam-sujeong', titleDisease: '과민성대장증후군', topicAngle: { id: 'morning-diarrhea' }, knowledge: prepared, requireVerifiedSources: true });
 assert.deepStrictEqual(validation.errors.filter(error => /IBS|verified medical sources|Topic evidence|explanation|Clinic facts/.test(error)), []);
