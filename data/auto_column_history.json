@@ -1750,5 +1750,16 @@
     "topicAngle": "sweat-odor",
     "title": "[판교 다한증] 땀의 양과 냄새 고민은 같은 문제일까요",
     "slug": "bundang-pangyo-hyperhidrosis-sweat-odor"
+  },
+  {
+    "publishDate": "2026-12-10T23:18:56.002+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "adhd",
+    "topicAngle": "homework-start-delay",
+    "title": "[경기광주 ADHD] 숙제를 시작하기까지 오래 걸리는 아이, 의지가 부족한 걸까요",
+    "slug": "gyeonggi-gwangju-adhd-homework-start-delay"
   }
 ]
