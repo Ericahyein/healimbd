@@ -23,6 +23,14 @@
           </span>
           <span class="location-btn-text">카카오맵 길찾기</span>
         </a>
+        {{ if eq .RelPermalink "/location/" }}
+  <a href="https://www.google.com/maps?cid=6198534976999537498"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="btn-location-action">
+    <span class="location-btn-text">구글 지도에서 보기</span>
+  </a>
+{{ end }}
       </div>
     </div>
 
