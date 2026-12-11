@@ -1761,5 +1761,16 @@
     "topicAngle": "homework-start-delay",
     "title": "[경기광주 ADHD] 숙제를 시작하기까지 오래 걸리는 아이, 의지가 부족한 걸까요",
     "slug": "gyeonggi-gwangju-adhd-homework-start-delay"
+  },
+  {
+    "publishDate": "2026-12-11T10:26:10.026+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "panic",
+    "topicAngle": "driving-panic",
+    "title": "[성남 공황장애] 운전 중 공황 증상이 시작될까 두려워 운전을 피하게 될 때",
+    "slug": "seongnam-main-panic-driving-panic"
   }
 ]
