@@ -1772,5 +1772,16 @@
     "topicAngle": "driving-panic",
     "title": "[성남 공황장애] 운전 중 공황 증상이 시작될까 두려워 운전을 피하게 될 때",
     "slug": "seongnam-main-panic-driving-panic"
+  },
+  {
+    "publishDate": "2026-12-11T23:55:42.706+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "anxiety",
+    "topicAngle": "irritability-worry",
+    "title": "[경기광주 불안장애] 별일 아닌 말에도 날카롭게 반응한다면, 불안과 기분 변화를 구분하는 기준",
+    "slug": "gyeonggi-gwangju-anxiety-irritability-worry"
   }
 ]
