@@ -11,7 +11,7 @@
   <header class="area-article-hero" aria-labelledby="local-condition-title">
     <div class="container area-detail-container">
       <nav class="area-breadcrumb" aria-label="현재 위치"><a href="{{ "/" | relURL }}">홈</a><span aria-hidden="true">/</span><a href="{{ "areas/" | relURL }}">지역별 진료 안내</a><span aria-hidden="true">/</span><a href="{{ $hub.RelPermalink }}">{{ $region.name }} 진료 안내</a><span aria-hidden="true">/</span><span aria-current="page">{{ .Params.condition_name }}</span></nav>
-      <p class="area-local-location">진료 장소: {{ $info.address }} · {{ $info.subway }}</p>
+      <p class="area-local-location">해아림한의원 분당점 · {{ $info.address }} · {{ $info.subway }}</p>
       <div class="area-doctor-strip">
         <div class="area-doctor-profile"><img src="{{ "images/doctor-son-profile.webp" | relURL }}" alt="손지웅 대표원장" width="48" height="48"><span class="area-doctor-review">{{ if $review.confirmed }}<small>의학적 검토</small><strong>{{ $review.reviewer }}</strong><span class="area-review-date">검토일: {{ $review.display_date }}</span>{{ else }}<small>의학적 검토 예정</small><strong>{{ $info.doctor }}</strong><span class="area-review-date">검토 완료·일자 확인 전</span>{{ end }}</span></div>
         <a href="{{ $info.naver_booking_url }}" class="area-guide-link" target="_blank" rel="noopener noreferrer">네이버 진료 예약 <span aria-hidden="true">→</span></a>
@@ -30,7 +30,8 @@
       <section class="area-local-preparation" id="local-preparation" aria-labelledby="local-preparation-title">
         <h2 id="local-preparation-title">{{ .Params.condition_name }} 첫 방문 전 준비해 주세요</h2>
         <ul>{{ range .Params.visit_preparation }}<li>{{ . }}</li>{{ end }}</ul>
-        <p>이미 받은 검사와 진료 내용, 복용 중인 약이 있다면 함께 알려 주세요. 필요한 평가는 증상과 진료 이력에 따라 선택합니다.</p>
+        <p>이미 받은 검사와 진료 내용, 복용 중인 약이 있다면 함께 알려 주세요.</p>
+        {{ partial "condition_first_visit_assessment.html" .Params.condition_slug }}
         <a href="{{ $condition.RelPermalink }}#visit-process" class="area-guide-link">{{ .Params.condition_name }}의 전체 검사·진료 과정 확인 <span aria-hidden="true">→</span></a>
       </section>
       {{ with .Params.faq }}
@@ -52,6 +53,7 @@
       <p><strong>정자역 3번 출구에서 약 150m 직진</strong>해 젤존타워 3차 4층 405호로 오시면 됩니다.</p>
       <p>{{ $info.parking }}.</p>
       <a href="{{ $hub.RelPermalink }}#area-route-heading" class="area-guide-link">출발역별 상세 환승·도보 안내 <span aria-hidden="true">→</span></a>
+      <p><a href="{{ "/location/" | relURL }}" class="area-guide-link">분당점 지도·주차 안내 <span aria-hidden="true">→</span></a></p>
       {{ with $region.related_areas }}<nav class="area-local-districts" aria-label="{{ $region.name }} 구별 방문 안내">{{ range . }}{{ with site.GetPage (printf "/areas/%s" .) }}<a href="{{ .RelPermalink }}">{{ .Params.area_name }} 안내</a>{{ end }}{{ end }}</nav>{{ end }}
       <hr><h3>예약과 진료시간</h3><p><a href="tel:{{ $info.phone }}">{{ $info.phone }}</a></p>
       <dl class="area-clinic-hours">{{ range $info.hours }}<div><dt>{{ .label }}</dt><dd>{{ .opens }}–{{ .closes }}{{ with .note }} <span>{{ . }}</span>{{ end }}</dd></div>{{ end }}</dl>

@@ -16,7 +16,7 @@
       <span class="page-hero-tag">{{ $clinical.Params.hero_kicker | default "CLINICAL GUIDE" }}</span>
       <h1 class="page-hero-title"{{ if $isArea }} id="local-condition-title"{{ end }}>{{ if $isArea }}{{ $title }}{{ else if and (not $isLocal) (not .Params.hero_heading) }}<span class="condition-title-part condition-title-part-0">{{ $displayName }}</span> <span class="condition-title-part condition-title-part-1">증상·검사·치료 안내</span>{{ else }}{{ range $index, $part := split $title "ㅣ" }}{{ if $index }}<span class="condition-title-divider">ㅣ</span>{{ end }}<span class="condition-title-part condition-title-part-{{ $index }}">{{ $part }}</span>{{ end }}{{ end }}</h1>
       {{ if and (not $isLocal) (not $isArea) (not .Params.hero_heading) }}<p class="condition-editorial-subtitle">{{ .Title }}</p>{{ end }}
-      <p class="page-hero-desc">{{ .Params.hero_summary }}</p>
+      <p class="page-hero-desc">{{ if or $isLocal $isArea }}진료는 정자역 인근 해아림한의원 분당점에서 진행합니다. {{ end }}{{ .Params.hero_summary }}</p>
     </div>
     <img class="condition-editorial-photo" src="{{ $image | relURL }}" alt="" width="1024" height="768" fetchpriority="high" decoding="async">
   </div>
