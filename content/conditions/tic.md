@@ -88,7 +88,7 @@ faq:
 - question: 학교에서는 괜찮은데 집에서만 심하면 일부러 하는 건가요?
   answer: 그렇게 판단하지 않습니다. 상황에 따라 틱이 달라지거나 학교에서 잠시 억제한 증상이 집에서 더 잘 보일 수 있습니다. 집과 학교의 관찰 내용이 달라도 어느 한쪽이 틀렸다는 뜻은 아니며, 아이의 피로와
     불편을 함께 확인합니다.
-- question: 틱이 있으면 MRI나 뇌파검사를 꼭 받아야 하나요?
+- question: 다른 원인을 확인하기 위한 MRI·뇌파검사는 언제 고려하나요?
   answer: 모든 경우에 필요한 것은 아닙니다. 틱은 증상의 모습과 시작 시점, 경과를 중심으로 평가합니다. MRI나 뇌파검사는 다른 질환이 의심되는 경우 의료진이 필요성을 판단하며, 정상 결과만으로 틱을 배제하거나
     검사 수치 하나로 틱을 확진하지 않습니다.
 - question: 줄었던 틱이 다시 보이면 치료가 실패한 건가요?
@@ -117,7 +117,7 @@ patient_flow_version: 1
 patient_guide_key: tic
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>틱장애 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 필요한 평가</h3><div class="reference-copy"><p>문진·설진·복진·진맥과 함께 상태에 따라 뇌인지검사·뇌기능검사·뇌 충동성 검사·정서심리검사의 필요성을 판단합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>개인별 치료 상담</h3><div class="reference-copy"><p>현재 증상, 생활의 불편과 기존 치료 내용을 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>필요한 경우 훈련 선택</h3><div class="reference-copy"><p>뉴로피드백·밸런싱·IM은 연령과 협조도, 평가 결과에 따라 선택하며 모든 환자에게 일괄 적용하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>가정·학교에서의 대응, 수면·피로·생활 변화를 함께 확인하며 증상과 일상 불편의 경과에 맞춰 계획을 조정합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>틱장애 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 초진 검사</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사·주의집중력·충동성 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>개인별 치료 상담</h3><div class="reference-copy"><p>현재 증상, 생활의 불편과 기존 치료 내용을 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>필요한 경우 훈련 선택</h3><div class="reference-copy"><p>뉴로피드백·밸런싱·IM은 연령과 협조도, 평가 결과에 따라 선택하며 모든 환자에게 일괄 적용하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>가정·학교에서의 대응, 수면·피로·생활 변화를 함께 확인하며 증상과 일상 불편의 경과에 맞춰 계획을 조정합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="tic-assessment"><h2>해아림한의원 분당점에서는 무엇을 확인하나요?</h2>
 <div class="reference-copy">
 <p>첫 진료에서는 틱의 빈도만 세지 않습니다. 증상이 시작된 과정, 운동틱과 음성틱의 변화, 학교와 가정에서의 차이, 수면·피로·미디어 사용, 정서적 긴장과 동반 증상을 함께 살핍니다.</p>
@@ -136,18 +136,18 @@ patient_guide_key: tic
 <li>
 <strong>기존 진료와 복용 정보</strong>: 다른 진료과의 평가, 검사 결과, 약·영양제의 이름과 용량, 복용 뒤의 변화를 확인합니다.</li>
 </ul>
-<h3 id="필요한-평가를-선택하고-결과를-함께-해석합니다">필요한 평가를 선택하고 결과를 함께 해석합니다</h3>
-<p>분당점에서는 필요에 따라 다음 평가를 진료의 참고 자료로 활용합니다.</p>
+<h3 id="필요한-평가를-선택하고-결과를-함께-해석합니다">초진 검사 결과를 함께 해석합니다</h3>
+<p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>
 <div class="reference-grid-2">
 <article class="reference-card"><span class="reference-card-number">01</span><h3>뇌인지검사</h3>
 <div class="reference-copy"><p>주의집중, 억제 조절 등 인지 기능의 현재 상태를 살핍니다. 틱과 함께 과제 수행이나 주의력의 어려움이 있는지 파악하는 데 참고합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>뇌기능검사</h3>
-<div class="reference-copy"><p>뇌 기능의 반응 특성을 확인해 전체 진료 계획을 세우는 데 참고합니다. 결과 수치만으로 틱의 원인이나 중증도를 확정하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>뇌 충동성 검사</h3><div class="reference-copy"><p>ADHD·틱장애 진료에서 필요한 경우 시행하는 검사입니다. 검사 결과는 문진·관찰 내용 및 다른 평가 결과와 함께 종합해 설명합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>정서심리검사</h3>
+<div class="reference-copy"><p>뇌 기능의 반응 특성을 확인해 전체 진료 계획을 세우는 데 참고합니다. 결과 수치만으로 틱의 원인이나 중증도를 확정하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>주의집중력·충동성 검사</h3><div class="reference-copy"><p>과제 중 주의를 유지하는 양상과 반응을 조절하는 정도를 살핍니다. 결과는 생활에서 관찰한 내용 및 다른 검사 결과와 함께 해석합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>정서검사</h3>
 <div class="reference-copy"><p>불안, 스트레스와 정서 상태 및 일상 적응을 확인합니다. 아이가 증상이나 주변 반응 때문에 겪는 부담도 함께 살핍니다.</p></div></article><article class="reference-card"><span class="reference-card-number">05</span><h3>문진·설진·복진·진맥</h3>
 <div class="reference-copy"><p>증상 경과와 수면·소화·피로를 묻고 한의학적 관점에서 전반적인 몸 상태를 살핍니다. 복용 중인 약과 기존 검사·진료 내용도 함께 확인합니다.</p></div></article>
 </div>
 <p>이러한 검사는 틱장애를 단독으로 확진하거나 다른 의료기관의 진단을 대신하는 수단이 아닙니다. 관찰된 증상과 생활 기능, 기존 진료 내용을 종합하기 위한 자료로 사용합니다.</p>
 <p>검사 결과를 볼 때는 어떤 어려움을 확인하려고 시행했는지, 문진과 일상 관찰에 부합하는지, 이후 진료에서 무엇을 우선할지 함께 설명합니다. 검사 점수가 달라진 것과 실제 생활이 편해진 것은 구분해 살핍니다. 아이의 연령과 이해도, 당일 수면·피로도 고려합니다.</p>
-<h3 id="mri뇌파검사를-모두-받아야-하나요">MRI·뇌파검사를 모두 받아야 하나요?</h3>
+<h3 id="mri뇌파검사를-모두-받아야-하나요">다른 원인을 확인하기 위한 MRI·뇌파검사는 언제 고려하나요?</h3>
 <p>틱은 주로 증상의 모습과 경과를 바탕으로 평가하며, 모든 아이에게 영상검사나 뇌파검사가 필요한 것은 아닙니다. 다른 신경학적 증상이나 전형적이지 않은 경과가 있다면 관련 진료과에서 다른 원인을 확인하기 위한 검사를 판단할 수 있습니다. 정상 검사 결과가 틱이 없다는 뜻은 아니며, 뇌기능 평가 수치만으로 틱의 원인이나 치료 효과를 확정하지 않습니다.</p>
 <h3 id="adhd불안강박수면-문제도-함께-확인합니다">ADHD·불안·강박·수면 문제도 함께 확인합니다</h3>
 <p>틱과 함께 산만함이나 충동성, 반복 확인, 불안, 잠들기 어려움이 나타날 수 있습니다. 이런 모습만으로 동반 질환을 진단하지 않으며, <strong>아이에게 가장 큰 불편을 주는 문제가 무엇인지</strong>부터 확인합니다. 평가 결과에 따라 다른 진료과의 진료를 우선하거나 병행할 수 있습니다.</p>
@@ -382,5 +382,5 @@ patient_guide_key: tic
 </ul>
 <p>증상이 가볍고 일상에 지장이 없다면 경과 관찰이 적절한 경우도 있습니다. 반대로 짧은 기간이라도 아이의 기능과 정서에 미치는 영향이 크다면 조기에 상담하는 편이 좋습니다.</p>
 <p>새로운 틱이 보이거나 한동안 심해졌다는 사실만으로 뚜렛증후군으로 진행하거나 치료가 실패했다고 판단하지 않습니다. 증상의 전체 경과와 일상 기능을 함께 보고, 경과 관찰 중에도 불편이 커지면 다시 평가합니다.</p>
-<p><strong>진료 시점과 치료 시작은 구분해서 생각할 수 있습니다.</strong> 증상이 틱인지 잘 모르겠거나 보호자와 아이의 걱정이 크다면 먼저 상담해 관찰 방법과 다음 평가 시점을 정할 수 있습니다. 반대로 일정 기간이 지났다는 이유만으로 모든 검사와 치료가 자동으로 필요한 것은 아닙니다.</p>
+<p><strong>진료 시점과 치료 시작은 구분해서 생각할 수 있습니다.</strong> 증상이 틱인지 잘 모르겠거나 보호자와 아이의 걱정이 크다면 먼저 상담해 관찰 방법과 다음 평가 시점을 정할 수 있습니다. 추가 검사와 치료의 필요성은 증상의 경과와 생활에서의 어려움을 함께 살펴 판단합니다.</p>
 </div></section>
