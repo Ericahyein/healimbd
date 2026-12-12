@@ -1794,5 +1794,16 @@
     "topicAngle": "dyspepsia-early-satiety",
     "title": "[성남 신경성 소화불량] 조금만 먹어도 금방 배부른 증상이 반복될 때",
     "slug": "seongnam-main-functional-dyspepsia-dyspepsia-early-satiety"
+  },
+  {
+    "publishDate": "2026-12-12T23:42:54.066+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "sleep",
+    "topicAngle": "variable-bedtime",
+    "title": "[용인 불면증] 잠드는 시간이 날마다 달라질 때 수면 리듬을 어떻게 기록할까요",
+    "slug": "yongin-main-sleep-variable-bedtime"
   }
 ]
