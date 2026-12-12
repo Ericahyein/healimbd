@@ -1805,5 +1805,16 @@
     "topicAngle": "variable-bedtime",
     "title": "[용인 불면증] 잠드는 시간이 날마다 달라질 때 수면 리듬을 어떻게 기록할까요",
     "slug": "yongin-main-sleep-variable-bedtime"
+  },
+  {
+    "publishDate": "2026-12-13T08:59:11.830+09:00",
+    "geoId": "seongnam-bundang",
+    "displayRegion": "분당",
+    "parentRegion": "성남",
+    "regionType": "district",
+    "disease": "adhd",
+    "topicAngle": "adhd-medication-effect-log",
+    "title": "[분당 ADHD] 집중력은 좋아졌는데 식욕과 수면이 흔들린다면, 약효를 판단하는 관찰 기준",
+    "slug": "seongnam-bundang-adhd-adhd-medication-effect-log"
   }
 ]
