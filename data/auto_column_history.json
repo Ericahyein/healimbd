@@ -1783,5 +1783,16 @@
     "topicAngle": "irritability-worry",
     "title": "[경기광주 불안장애] 별일 아닌 말에도 날카롭게 반응한다면, 불안과 기분 변화를 구분하는 기준",
     "slug": "gyeonggi-gwangju-anxiety-irritability-worry"
+  },
+  {
+    "publishDate": "2026-12-12T10:25:52.616+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "autonomic",
+    "topicAngle": "dyspepsia-early-satiety",
+    "title": "[성남 신경성 소화불량] 조금만 먹어도 금방 배부른 증상이 반복될 때",
+    "slug": "seongnam-main-functional-dyspepsia-dyspepsia-early-satiety"
   }
 ]
