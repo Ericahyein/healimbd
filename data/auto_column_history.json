@@ -1827,5 +1827,16 @@
     "topicAngle": "tic-medication-log",
     "title": "[경기광주 틱장애] 틱 치료제 복용 후의 변화와 졸림을 놓치지 않으려면 무엇을 기록해야 할까요",
     "slug": "gyeonggi-gwangju-tic-tic-medication-log"
+  },
+  {
+    "publishDate": "2026-12-14T08:43:32.194+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "panic",
+    "topicAngle": "flight-travel",
+    "title": "[판교 공황장애] 비행기나 장거리 이동을 앞두고 공황이 걱정될 때",
+    "slug": "bundang-pangyo-panic-flight-travel"
   }
 ]
