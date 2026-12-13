@@ -1816,5 +1816,16 @@
     "topicAngle": "adhd-medication-effect-log",
     "title": "[분당 ADHD] 집중력은 좋아졌는데 식욕과 수면이 흔들린다면, 약효를 판단하는 관찰 기준",
     "slug": "seongnam-bundang-adhd-adhd-medication-effect-log"
+  },
+  {
+    "publishDate": "2026-12-13T22:14:30.935+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "tic",
+    "topicAngle": "tic-medication-log",
+    "title": "[경기광주 틱장애] 틱 치료제 복용 후의 변화와 졸림을 놓치지 않으려면 무엇을 기록해야 할까요",
+    "slug": "gyeonggi-gwangju-tic-tic-medication-log"
   }
 ]
