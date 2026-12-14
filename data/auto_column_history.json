@@ -1838,5 +1838,16 @@
     "topicAngle": "flight-travel",
     "title": "[판교 공황장애] 비행기나 장거리 이동을 앞두고 공황이 걱정될 때",
     "slug": "bundang-pangyo-panic-flight-travel"
+  },
+  {
+    "publishDate": "2026-12-14T22:53:29.325+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "ibs",
+    "topicAngle": "urgency-without-diarrhea",
+    "title": "[용인 과민성대장증후군] 설사는 아닌데 갑자기 화장실이 급해질 때",
+    "slug": "yongin-main-ibs-urgency-without-diarrhea"
   }
 ]
