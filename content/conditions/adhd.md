@@ -1,6 +1,6 @@
 ---
 title: "ADHD, 산만함과 충동성이 일상을 어렵게 한다면"
-seo_title: "분당 ADHD 검사, 치료병원 | 해아림한의원 분당점 | 주의력결핍·충동성·집중력"
+seo_title: "분당 ADHD 검사·치료병원 | 해아림한의원 분당점"
 seo_title_exact: true
 condition_name: "ADHD"
 column_categories: ["adhd"]
@@ -8,7 +8,7 @@ date: 2026-09-28
 lastmod: 2026-12-15
 author: "해아림한의원 분당점 의료 콘텐츠팀"
 medical_review_status: "source_based"
-description: "산만함·충동성·반복 실수로 일상이 어려울 때 살펴볼 소아·성인 ADHD 증상을 안내합니다. 해아림한의원 분당점의 평가·검사와 치료·훈련 선택, 방문 준비를 확인하세요."
+description: "산만함·충동성·집중력 저하와 반복되는 실수로 어려움을 겪는 소아청소년과 성인을 진료합니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사와 충동성·주의력 검사, 총 4가지를 시행하고 학습·업무·일상의 어려움을 함께 살핍니다."
 summary: "ADHD의 연령별 증상과 감별, 진료가 필요한 시점 및 분당점의 검사·치료 과정을 안내합니다."
 keywords: ["ADHD", "ADHD 증상", "ADHD 치료", "소아 ADHD", "성인 ADHD", "분당 ADHD", "판교 ADHD", "성남 ADHD", "용인 ADHD", "경기광주 ADHD"]
 image: "images/clinics/clinic-adhd.webp"
