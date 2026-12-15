@@ -20,7 +20,7 @@ answer_title: "자율신경실조증은 하나의 단일 질환명이 아닙니�
 answer_summary: "자율신경계와 관련된 여러 증상을 설명할 때 쓰이는 폭넓은 표현입니다. 증상의 패턴을 확인하고 심장·신경·내분비 등 다른 원인을 감별하는 과정이 우선입니다."
 faq:
 - question: 분당점의 자율신경실조증 초진 검사에서는 무엇을 확인하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 두근거림·어지럼·소화 불편·열감 등이 생긴 시점과 서로 겹치는 양상을 확인합니다. 기존 내과·신경과 평가와 복용 정보, 수면·피로를 함께 살펴 개인별 진료 방향을 안내합니다.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 두근거림·어지럼·소화 불편·열감 등이 생긴 시점과 서로 겹치는 양상을 확인합니다. 기존 내과·신경과 평가와 복용 정보, 수면·피로를 함께 살펴 개인별 진료 방향을 안내합니다.
 - question: 여러 자율신경 증상이 함께 있을 때 진료 순서는 어떻게 정하나요?
   answer: 가장 불편한 증상과 일상을 제한하는 상황부터 확인하고, 각각 언제 시작됐는지와 기존 원인 평가를 함께 살핍니다. 동시에 나타난 불편과 서로 다른 시점의 불편을 구분해 설명한 뒤 한약·침구 치료 및 생활 관리 방향을 상담합니다. 경과에서는 증상 변화와 함께 식사·수면·출근·외출에서 달라진 점도 확인합니다.
 - question: 자율신경실조증은 정식 진단명인가요?
@@ -76,7 +76,7 @@ patient_flow_version: 1
 patient_guide_key: autonomic
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>자율신경실조증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>자세·식사·더위·긴장과 증상의 관계, 내과·신경과 검사 및 복용 약을 정리해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>자율신경실조증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>자세·식사·더위·긴장과 증상의 관계, 내과·신경과 검사 및 복용 약을 정리해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="autonomic-assessment"><h2>해아림한의원 분당점 자율신경 정밀 검사 시스템</h2>
 <div class="reference-copy">
 <p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>

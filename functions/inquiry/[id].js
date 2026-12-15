@@ -503,7 +503,7 @@ export async function onRequestGet(context) {
               </div>
               <div class="doctor-answer-content" id="standalone-answer-content">${cleanAnswer}</div>
               <div class="doctor-answer-footer">
-                <p class="answer-notice">※ 본 답변은 작성해 주신 내용을 바탕으로 한 일반적인 안내입니다. 내원 시 문진·설진·복진·진맥을 기본으로 하며, 필요에 따라 뇌인지검사·뇌기능검사·정서심리검사를 종합해 진료합니다.</p>
+                <p class="answer-notice">※ 본 답변은 작성해 주신 내용을 바탕으로 한 일반적인 안내입니다. 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다.</p>
               </div>
             </div>
             <div class="inq-unanswered-box" id="standalone-unanswered" style="margin-top: 24px;${isAnswered ? 'display:none;' : ''}">

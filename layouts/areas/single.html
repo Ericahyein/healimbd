@@ -62,6 +62,7 @@
         <div class="area-section-heading">
           <h2 id="area-condition-heading">해아림 분당점은 어떤 질환을 진료할까요?</h2>
           <p>소아청소년과 성인의 증상을 상담하며, 질환별 안내에서 증상·검사·진료 과정과 방문 준비를 확인할 수 있습니다.</p>
+          {{ partial "condition_first_visit_assessment.html" "general" }}
         </div>
         <nav class="area-all-conditions" aria-label="질환별 진료 안내">
           {{ range $conditions }}{{ $slug := . }}{{ with site.GetPage (printf "/conditions/%s" .) }}

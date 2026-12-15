@@ -69,7 +69,9 @@ const regressions = require('./fixtures/column_editorial_regressions.json');
   for (const diseaseId of ['sleep', 'adhd', 'tic']) {
     const guidance = prepareArticleKnowledge(loadMedicalKnowledge(diseaseId), { disease: { id: diseaseId } }).evaluationGuidance;
     assert(guidance.startsWith(firstVisitGuidance(diseaseId)));
-    assert.equal(guidance.includes('주의집중력검사·충동성검사'), diseaseId !== 'sleep');
+    assert.equal(guidance.includes('충동성·주의력 검사'), diseaseId !== 'sleep');
+    assert(guidance.includes('총 3가지 검사를 시행합니다.'));
+    assert.equal(guidance.includes('총 4가지 검사를 시행합니다.'), diseaseId !== 'sleep');
     assert.deepEqual(firstVisitErrors(clinicAssessment(diseaseId), diseaseId), []);
   }
   assert(capturedPrompt.includes(firstVisitGuidance('adhd')), 'real writer request includes ADHD first-visit facts');
@@ -79,9 +81,11 @@ const regressions = require('./fixtures/column_editorial_regressions.json');
   assert(firstVisitErrors(`${clinicAssessment('sleep')} ${oldCopy}`, 'sleep').some(e => e.includes('선택 검사')));
   assert(firstVisitErrors(`${clinicAssessment('sleep')} 주의집중력·충동성 검사도 초진에 진행합니다.`, 'sleep').some(e => e.includes('칼럼에서만')));
   assert(firstVisitErrors(clinicAssessment('sleep'), 'sleep', '초진에 충동성 검사도 시행합니다.').length > 0);
-  assert(firstVisitErrors(clinicAssessment('sleep'), 'adhd').length > 0, 'the two ADHD add-ons cannot be omitted');
+  assert(firstVisitErrors(clinicAssessment('sleep'), 'adhd').length > 0, 'the single combined ADHD add-on cannot be omitted');
   assert.deepEqual(firstVisitErrors(`${clinicAssessment('tic')} 평가 후 필요에 따라 뉴로피드백 훈련을 고려할 수 있습니다.`, 'tic'), []);
   assert.deepEqual(firstVisitErrors(`${clinicAssessment('sleep')} 필요에 따라 수면다원검사를 위해 의뢰합니다.`, 'sleep'), []);
+  assert(firstVisitErrors(`${clinicAssessment('adhd')} 초진 검사는 총 5가지입니다.`, 'adhd').length > 0);
+  assert(firstVisitErrors(`${clinicAssessment('tic')} 충동성·주의력 검사는 필요한 경우 시행합니다.`, 'tic').some(e => e.includes('선택 검사')));
   const sleepAssessment = '코골이 또는 수면 중 호흡 문제가 있으면 원인 평가를 의료진과 상의할 수 있습니다.';
   assert.equal(checkClinicFacts(clinicHeading + '\n' + sleepAssessment, 'sleep').valid, true);
   for (const name of ['인지행동치료', '인지 행동 치료', '인지·행동 요법', 'CBT', 'CBT-I', 'CBTI', 'Cognitive Behavioral Therapy']) {

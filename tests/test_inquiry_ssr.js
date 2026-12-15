@@ -252,7 +252,7 @@ async function runTests() {
         assert.ok(html.includes('href="/favicon.ico"'), 'Standalone inquiry HTML must declare the site favicon');
         assert.ok(html.includes('href="/guide/"'), 'Inquiry navigation must point to the canonical guide page');
         assert.ok(!html.includes('href="/treatments/"'), 'Inquiry navigation must not point to the retired treatments route');
-        assert.ok(html.includes('뇌인지검사·뇌기능검사·정서심리검사'), 'Clinical notice must describe the actual clinic examination set');
+        assert.ok(html.includes('뇌기능검사·뇌인지검사·정서검사'), 'Clinical notice must describe the actual clinic examination set');
         assert.ok(html.includes('031-716-8575'), 'SSR detail must use the current canonical clinic phone number');
 
         const headResponse = await handleInquiryHead({

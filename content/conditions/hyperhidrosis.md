@@ -20,7 +20,7 @@ answer_title: "땀이 나는 부위와 시점이 원인 구분의 단서입니�
 answer_summary: "어릴 때부터 양쪽 손발·겨드랑이에 국소적으로 나타나는 원발성 다한증과 질환·약물로 생기는 이차성 다한증은 평가와 치료 방향이 다릅니다."
 faq:
 - question: 분당점에서는 다한증 초진 검사를 어떻게 진행하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 땀이 나는 부위와 시작 시기, 긴장·더위·수면과의 관계를 확인합니다. 기존 진료·검사와 복용 정보, 환복·필기·업무 등 실제 생활의 불편을 함께 살펴 진료 방향을 안내합니다.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 땀이 나는 부위와 시작 시기, 긴장·더위·수면과의 관계를 확인합니다. 기존 진료·검사와 복용 정보, 환복·필기·업무 등 실제 생활의 불편을 함께 살펴 진료 방향을 안내합니다.
 - question: 손발·겨드랑이·얼굴 다한증은 진료에서 어떻게 구분해 살피나요?
   answer: 발한 부위와 범위, 양쪽에 나타나는지, 언제 시작됐고 어떤 상황에서 불편한지를 나누어 살핍니다. 손발은 필기·악수, 겨드랑이는 옷의 젖음과 환복, 얼굴은 대화·업무 중 불편처럼 실제 영향을 확인합니다. 기존 원인 평가와 수면·소화·긴장 상태를 함께 보며 개인별 한약·침구 치료와 생활 관리 방향을 상담합니다.
 - question: 땀이 많으면 모두 다한증인가요?
@@ -58,7 +58,7 @@ patient_flow_version: 1
 patient_guide_key: hyperhidrosis
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>다한증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>땀이 나는 부위와 좌우 차이, 시작 시기와 야간 발한, 복용 약·갑상선·혈당 검사 이력을 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>다한증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>땀이 나는 부위와 좌우 차이, 시작 시기와 야간 발한, 복용 약·갑상선·혈당 검사 이력을 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="hyperhidrosis-assessment"><h2>분당점 다한증 검사와 진료 과정</h2>
 <div class="reference-copy"><div class="reference-copy">
 <p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>

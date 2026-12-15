@@ -51,12 +51,12 @@ image: "images/clinics/clinic-tic.webp"
 image_alt: "틱장애 증상과 진료 과정을 설명하는 소아청소년 진료 이미지"
 hero_kicker: "TIC DISORDER · TOURETTE SYNDROME"
 hero_title_lines: ["틱장애", "증상·검사·치료 안내"]
-hero_summary: "해아림한의원 분당점은 성남시 분당구 정자역 인근에서 소아·청소년과 성인의 운동틱·음성틱·뚜렛증후군을 진료합니다. 초진에는 뇌기능검사(QEEG), 뇌인지검사, 정서검사와 주의집중력·충동성 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 증상 경과와 일상생활의 불편을 살펴 진료 방향을 안내합니다."
+hero_summary: "해아림한의원 분당점은 성남시 분당구 정자역 인근에서 소아·청소년과 성인의 운동틱·음성틱·뚜렛증후군을 진료합니다. 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 증상 경과와 일상생활의 불편을 살펴 진료 방향을 안내합니다."
 answer_title: "반복되는 행동, 무엇부터 확인하면 좋을까요?"
 answer_summary: "눈 깜빡임이나 헛기침이 이어진다면 처음 보인 시점과 일상에서의 변화를 차분히 살펴보세요. 틱은 일부러 하는 행동이 아니며, 한 가지 모습이나 체크리스트만으로 진단하지 않습니다."
 faq:
 - question: 해아림한의원 분당점에서는 틱장애 초진 검사를 어떻게 진행하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사와 주의집중력·충동성 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 증상의 변화와 수면·정서·학교생활 등을 살펴 개인별 진료 방향을 안내합니다. 자연스럽게 촬영한 증상 영상이나 기존 검사 결과가 있다면 함께 준비해 주세요.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 증상의 변화와 수면·정서·학교생활 등을 살펴 개인별 진료 방향을 안내합니다. 자연스럽게 촬영한 증상 영상이나 기존 검사 결과가 있다면 함께 준비해 주세요.
 - question: 검사 결과를 확인한 뒤 틱장애 진료는 어떻게 이어지나요?
   answer: 검사 결과와 진찰 내용을 설명한 뒤 아이나 성인이 가장 불편해하는 증상과 생활의 어려움을 중심으로 진료 계획을 정합니다. 틱의 양상, 수면·소화·피로와 동반 어려움에 따라 한약·침구 치료와 생활 관리 방향을 상담합니다. 이후에는 반복 움직임과 소리의 변화뿐 아니라 통증·학교생활·업무의 불편도 함께 확인합니다.
 - question: 눈 깜빡임이 잦으면 모두 틱장애인가요?
@@ -112,7 +112,7 @@ patient_flow_version: 1
 patient_guide_key: tic
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>틱장애 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 초진 검사</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사·주의집중력·충동성 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>개인별 치료 상담</h3><div class="reference-copy"><p>현재 증상, 생활의 불편과 기존 치료 내용을 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>필요한 경우 훈련 선택</h3><div class="reference-copy"><p>뉴로피드백·밸런싱·IM은 연령과 협조도, 평가 결과에 따라 선택하며 모든 환자에게 일괄 적용하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>가정·학교에서의 대응, 수면·피로·생활 변화를 함께 확인하며 증상과 일상 불편의 경과에 맞춰 계획을 조정합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>틱장애 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 초진 검사</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>개인별 치료 상담</h3><div class="reference-copy"><p>현재 증상, 생활의 불편과 기존 치료 내용을 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>필요한 경우 훈련 선택</h3><div class="reference-copy"><p>뉴로피드백·밸런싱·IM은 연령과 협조도, 평가 결과에 따라 선택하며 모든 환자에게 일괄 적용하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>가정·학교에서의 대응, 수면·피로·생활 변화를 함께 확인하며 증상과 일상 불편의 경과에 맞춰 계획을 조정합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="tic-assessment"><h2>해아림한의원 분당점에서는 무엇을 확인하나요?</h2>
 <div class="reference-copy">
 <p>첫 진료에서는 틱의 빈도만 세지 않습니다. 증상이 시작된 과정, 운동틱과 음성틱의 변화, 학교와 가정에서의 차이, 수면·피로·미디어 사용, 정서적 긴장과 동반 증상을 함께 살핍니다.</p>
@@ -136,7 +136,7 @@ patient_guide_key: tic
 <div class="reference-grid-2">
 <article class="reference-card"><span class="reference-card-number">01</span><h3>뇌인지검사</h3>
 <div class="reference-copy"><p>주의집중, 억제 조절 등 인지 기능의 현재 상태를 살핍니다. 틱과 함께 과제 수행이나 주의력의 어려움이 있는지 파악하는 데 참고합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>뇌기능검사</h3>
-<div class="reference-copy"><p>뇌 기능의 반응 특성을 확인해 전체 진료 계획을 세우는 데 참고합니다. 결과 수치만으로 틱의 원인이나 중증도를 확정하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>주의집중력·충동성 검사</h3><div class="reference-copy"><p>과제 중 주의를 유지하는 양상과 반응을 조절하는 정도를 살핍니다. 결과는 생활에서 관찰한 내용 및 다른 검사 결과와 함께 해석합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>정서검사</h3>
+<div class="reference-copy"><p>뇌 기능의 반응 특성을 확인해 전체 진료 계획을 세우는 데 참고합니다. 결과 수치만으로 틱의 원인이나 중증도를 확정하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>충동성·주의력 검사</h3><div class="reference-copy"><p>과제 중 주의를 유지하는 양상과 반응을 조절하는 정도를 살핍니다. 결과는 생활에서 관찰한 내용 및 다른 검사 결과와 함께 해석합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>정서검사</h3>
 <div class="reference-copy"><p>불안, 스트레스와 정서 상태 및 일상 적응을 확인합니다. 아이가 증상이나 주변 반응 때문에 겪는 부담도 함께 살핍니다.</p></div></article><article class="reference-card"><span class="reference-card-number">05</span><h3>문진·설진·복진·진맥</h3>
 <div class="reference-copy"><p>증상 경과와 수면·소화·피로를 묻고 한의학적 관점에서 전반적인 몸 상태를 살핍니다. 복용 중인 약과 기존 검사·진료 내용도 함께 확인합니다.</p></div></article>
 </div>

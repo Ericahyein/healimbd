@@ -30,9 +30,9 @@ for(const [slug,name] of Object.entries(names)) {
   const faqStart=at('faq'),faqEnd=main.indexOf('</section>',faqStart),faqHtml=main.slice(faqStart,faqEnd);
   assert.strictEqual((faqHtml.match(/<details\b/g)||[]).length,faqs.length,url+': one visible FAQ per schema entry');
   for(const q of faqs) assert(html.includes(q.name)&&html.includes(q.acceptedAnswer.text),url+': visible structured answer');
-  if(['tic','adhd'].includes(slug))assert(text.includes('뇌 충동성 검사'),url+': actual impulse assessment included');
+  if(['tic','adhd'].includes(slug))assert(text.includes('충동성·주의력 검사'),url+': actual impulse assessment included');
   else {
-   assert(!text.includes('뇌 충동성 검사'),url+': no impulse test copied into other conditions');
+   assert(!text.includes('충동성·주의력 검사'),url+': no impulse test copied into other conditions');
    assert(!text.includes('HRV'),url+': no unperformed test');
    if(slug==='panic'&&!n) assert(text.includes('공황장애에는 해당 훈련치료를 적용하지 않습니다'),url+': explicit training exclusion');
    else assert(!/뉴로피드백|밸런싱|\bIM\b/.test(text),url+': correct training scope');

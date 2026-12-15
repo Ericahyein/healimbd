@@ -45,7 +45,7 @@ for (const [name, content] of Object.entries(conditions)) {
   }
 }
 
-for (const assessment of ['뇌인지검사', '뇌기능검사', '정서심리검사', '문진·설진·복진·진맥']) {
+for (const assessment of ['뇌인지검사', '뇌기능검사', '정서검사', '문진·설진·복진·진맥']) {
   for (const [name, content] of Object.entries(conditions)) {
     assert(content.includes(assessment), `${name}: missing actual assessment ${assessment}`);
   }

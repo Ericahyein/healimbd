@@ -20,7 +20,7 @@ answer_title: "불면증은 밤뿐 아니라 낮의 기능도 함께 봅니다"
 answer_summary: "잠들기 어렵거나 자주 깨고 너무 일찍 일어나는 문제가 충분한 수면 기회에도 반복되어 낮의 피로·집중력·기분에 영향을 주는지 확인합니다."
 faq:
 - question: 분당점에서는 불면증 초진 검사를 어떻게 진행하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 잠드는 데 걸리는 시간, 밤중 각성·새벽 각성과 다음 날의 피로·집중 상태를 살핍니다. 수면일지와 기존 수면 평가, 현재 복용 정보를 함께 확인해 개인별 진료 방향을 안내합니다.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 잠드는 데 걸리는 시간, 밤중 각성·새벽 각성과 다음 날의 피로·집중 상태를 살핍니다. 수면일지와 기존 수면 평가, 현재 복용 정보를 함께 확인해 개인별 진료 방향을 안내합니다.
 - question: 불면증 검사 결과를 본 뒤 한의 진료는 어떻게 이어지나요?
   answer: 검사 결과와 수면 양상을 설명한 뒤 잠들기·수면 유지·기상 후 회복감 중 어떤 어려움을 우선 살필지 정합니다. 수면에 대한 긴장과 생활 리듬, 소화·피로 및 기존 진료를 함께 확인해 한약·침구 치료와 생활 관리 방향을 상담합니다. 이후에는 수면 시간과 함께 낮의 졸림·업무·일상 기능의 변화를 확인합니다.
 - question: 몇 시간 자야 정상인가요?
@@ -72,7 +72,7 @@ patient_flow_version: 1
 patient_guide_key: insomnia
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>불면증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>취침·기상 시각과 야간 각성, 낮 기능, 코골이·무호흡과 복용 중인 수면제 정보를 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>불면증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>취침·기상 시각과 야간 각성, 낮 기능, 코골이·무호흡과 복용 중인 수면제 정보를 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="insomnia-assessment"><h2>해아림한의원 분당점 불면증 정밀 검사 시스템</h2>
 <div class="reference-copy">
 <p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>

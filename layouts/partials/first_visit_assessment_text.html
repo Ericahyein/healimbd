@@ -1,0 +1,8 @@
+{{- $basic := "초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다." -}}
+{{- $additional := "ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다." -}}
+{{- $exam := "검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다." -}}
+{{- $text := printf "%s %s" $basic $exam -}}
+{{- if in (slice "tic" "adhd" "general") . -}}
+  {{- $text = printf "%s %s %s" $basic $additional $exam -}}
+{{- end -}}
+{{- return $text -}}

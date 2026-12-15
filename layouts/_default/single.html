@@ -337,8 +337,8 @@
           <div class="clinic-step-item">
             <div class="step-badge">2단계</div>
             <div class="step-content">
-              <strong>자율신경 및 뇌기능 종합 검사</strong>
-              <p>스트레스 저항도, 자율신경 균형도, 뇌 활성도 및 수면 상태를 종합 측정합니다.</p>
+              <strong>초진 검사와 결과 확인</strong>
+              <p>{{ partial "first_visit_assessment_text.html" "general" }}</p>
             </div>
           </div>
 
@@ -559,7 +559,7 @@
         <div class="process-step-num">STEP 02</div>
         <div class="process-icon-wrap"><i class="ph-bold ph-chart-line-up"></i></div>
         <h3>다각도 원인 정밀 검사</h3>
-        <p>자율신경 균형 검사, 뇌기능 및 인지·정서 상태를 다각도로 평가하여 증상의 근본 원인을 입체적으로 분석합니다.</p>
+        <p>{{ partial "first_visit_assessment_text.html" "general" }}</p>
       </div>
 
       <div class="process-card">
@@ -708,7 +708,7 @@
           <div class="faq-answer-inner">
             <p>
               현재 가장 불편한 증상과 발생 과정, 수면·스트레스·생활습관 등을 자세히 확인하고, 
-              필요한 경우 자율신경·뇌기능·인지·정서 관련 검사를 함께 시행합니다. 검사 결과를 토대로 현재 상태와 치료 방향을 친절히 설명드립니다.
+              {{ partial "first_visit_assessment_text.html" "general" }}
             </p>
           </div>
         </div>

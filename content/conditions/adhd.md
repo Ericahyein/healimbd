@@ -20,7 +20,7 @@ answer_title: "ADHD는 의지나 훈육만의 문제가 아닙니다"
 answer_summary: "ADHD는 주의력, 충동 조절과 활동 수준의 어려움이 발달 단계에 비해 지속되고 기능에 영향을 주는 신경발달질환입니다. 연령과 환경에 따라 모습이 다를 수 있습니다."
 faq:
 - question: 분당점에서는 ADHD 초진 검사를 어떻게 진행하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사와 주의집중력·충동성 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 소아청소년은 발달·학습 이력과 가정·학교에서의 모습을, 성인은 어린 시절부터 이어진 어려움과 현재 업무·일상 관리를 함께 확인해 진료 방향을 안내합니다.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 소아청소년은 발달·학습 이력과 가정·학교에서의 모습을, 성인은 어린 시절부터 이어진 어려움과 현재 업무·일상 관리를 함께 확인해 진료 방향을 안내합니다.
 - question: ADHD 검사 후 치료와 훈련은 어떻게 정하나요?
   answer: 검사 결과와 진찰 내용, 가정·학교·직장에서 반복되는 어려움을 함께 설명하고 우선 도움받을 목표를 정합니다. 현재 상태와 수면·소화·피로 등을 바탕으로 한약·침구 치료와 생활 관리 방향을 상담하며, 훈련의 적용 여부는 별도로 평가합니다. 경과에서는 검사 과제의 수행뿐 아니라 숙제·일정 관리·업무 마무리 등 실제 생활의 변화도 함께 확인합니다.
 - question: 산만하면 모두 ADHD인가요?
@@ -70,14 +70,14 @@ patient_flow_version: 1
 patient_guide_key: adhd
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>ADHD 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>가정·학교·직장에서의 구체적인 어려움과 발달·학습 이력, 수면 및 복용 정보를 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사·주의집중력·충동성 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>ADHD 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>가정·학교·직장에서의 구체적인 어려움과 발달·학습 이력, 수면 및 복용 정보를 준비해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. ADHD·틱장애 초진에는 충동성·주의력 검사를 추가하여 총 4가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="adhd-assessment"><h2>해아림한의원 분당점 ADHD 정밀 검사 시스템</h2>
 <div class="reference-copy">
 <p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>
 <div class="reference-grid-2">
 <article class="reference-card"><span class="reference-card-number">01</span><h3>증상과 경과 확인</h3>
 <div class="reference-copy"><p>발달과 학습 이력, 가정·학교·직장의 모습, 수면과 동반 어려움, 기존 검사·약물 반응을 확인합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>기존 진료·복용 정보</h3>
-<div class="reference-copy"><p>검사 결과지와 진단, 처방약·일반약·영양제의 이름·용량 및 변경 뒤의 반응을 확인합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>주의집중력·충동성 검사</h3><div class="reference-copy"><p>과제 중 주의를 유지하는 양상과 반응을 조절하는 정도를 살핍니다. 결과는 생활에서 관찰한 내용 및 다른 검사 결과와 함께 해석합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>뇌인지검사</h3>
+<div class="reference-copy"><p>검사 결과지와 진단, 처방약·일반약·영양제의 이름·용량 및 변경 뒤의 반응을 확인합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>충동성·주의력 검사</h3><div class="reference-copy"><p>과제 중 주의를 유지하는 양상과 반응을 조절하는 정도를 살핍니다. 결과는 생활에서 관찰한 내용 및 다른 검사 결과와 함께 해석합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>뇌인지검사</h3>
 <div class="reference-copy"><p>주의·인지 반응과 과제 수행의 현재 상태를 생활에서 호소하는 어려움과 비교하는 참고자료로 활용합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">05</span><h3>뇌기능검사</h3>
 <div class="reference-copy"><p>뇌 기능의 반응 특성을 전반적인 상태를 이해하는 자료로 활용합니다. 수치 하나로 원인이나 중증도를 확정하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">06</span><h3>정서검사</h3>
 <div class="reference-copy"><p>불안·우울·스트레스와 일상 적응의 어려움, 증상으로 인한 부담을 함께 살핍니다.</p></div></article><article class="reference-card"><span class="reference-card-number">07</span><h3>문진·설진·복진·진맥</h3>

@@ -20,7 +20,7 @@ answer_title: "불안의 크기보다 일상에 미치는 영향을 봅니다"
 answer_summary: "불안장애는 단순히 예민한 성격을 뜻하지 않습니다. 걱정, 회피와 신체 긴장이 지속되는 기간과 상황, 기능 저하를 함께 평가합니다."
 faq:
 - question: 분당점의 불안장애 초진 검사는 어떻게 진행하나요?
-  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 걱정이 심해지는 상황과 신체 반응, 피하게 된 활동을 확인합니다. 불안이 수면·등교·업무·대인관계에 미치는 영향과 기존 진료 내용을 함께 살펴 진료 방향을 안내합니다.
+  answer: 초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 손지웅 대표원장이 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행하고, 걱정이 심해지는 상황과 신체 반응, 피하게 된 활동을 확인합니다. 불안이 수면·등교·업무·대인관계에 미치는 영향과 기존 진료 내용을 함께 살펴 진료 방향을 안내합니다.
 - question: 불안이 몸의 불편으로 나타날 때 한의 진료에서는 무엇을 살피나요?
   answer: 두근거림·소화 불편·근육 긴장처럼 실제로 겪는 불편과 불안이 생기는 상황을 함께 살핍니다. 기존 신체 원인 평가와 검사 결과, 수면·식사·피로를 확인한 뒤 한약·침구 치료와 생활 관리 방향을 상담합니다. 진료에서는 가장 줄이고 싶은 불편과 다시 이어가고 싶은 일상을 함께 정하고 경과를 확인합니다.
 - question: 걱정이 많으면 모두 불안장애인가요?
@@ -70,7 +70,7 @@ patient_flow_version: 1
 patient_guide_key: anxiety
 ---
 
-<section class="reference-section" data-reference-section="process" id="visit-process"><h2>불안장애·공포증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>걱정과 공포의 대상, 회피·반복 확인, 수면과 생활의 변화를 기록해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
+<section class="reference-section" data-reference-section="process" id="visit-process"><h2>불안장애·공포증 진료 과정</h2><div class="reference-grid-2"><article class="reference-card"><span class="reference-card-number">01</span><h3>증상·경과와 기존 평가 확인</h3><div class="reference-copy"><p>걱정과 공포의 대상, 회피·반복 확인, 수면과 생활의 변화를 기록해 주세요.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>초진 검사와 결과 설명</h3><div class="reference-copy"><p>초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다. 검사 수치 하나로 진단하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>개인별 치료와 관리 상담</h3><div class="reference-copy"><p>현재 증상과 생활의 불편, 기존 치료와 복용 정보를 바탕으로 한약·침구 치료 및 관리 방향을 상담합니다. 필요한 경우 다른 진료과 평가를 우선하거나 병행합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>생활 관리와 경과 확인</h3><div class="reference-copy"><p>수면·피로와 일상 기능의 변화를 함께 확인하며 경과에 맞춰 진료 계획을 조정합니다. 복용 중인 처방약은 임의로 중단하거나 줄이지 않고 처방 의료진과 상의합니다.</p></div></article></div></section>
 <section class="reference-section" data-reference-section="assessment" id="anxiety-assessment"><h2>해아림한의원 분당점 불안장애 정밀 검사 시스템</h2>
 <div class="reference-copy">
 <p>검사 결과는 문진, 증상 경과와 일상에서의 어려움을 함께 살펴 개인별 진료 방향을 정하는 데 참고합니다.</p>

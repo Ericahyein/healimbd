@@ -1,7 +1,7 @@
 ---
 title: "[수정구 불면증] 잠은 드는데 새벽마다 깨서 다시 잠들지 못하는 이유"
 date: 2026-09-09T09:32:52.401+09:00
-lastmod: 2026-09-30T09:00:00+09:00
+lastmod: 2026-12-15
 search_intent: "long_tail_column"
 condition_pillar: "/conditions/insomnia/"
 article_review_status: "medical_standard_based"
@@ -78,6 +78,8 @@ keywords:
 수면 중 과각성과 수면 위생의 관계는 [밤마다 뒤척이는 뇌의 과각성 상태, 수면 위생과 한방 관리 가이드](/blog/bundang-insomnia-sleep-disorder-cure/)에서도 함께 확인할 수 있습니다.
 
 ## 해아림한의원 분당점의 상태 평가 및 1:1 맞춤 관리
+
+초진에는 뇌기능검사·뇌인지검사·정서검사, 총 3가지 검사를 시행합니다. 검사 결과를 보면서 문진·설진·복진·진맥을 함께 진행합니다.
 
 해아림한의원 분당점에서는 새벽 각성 자체만을 분리해 보기보다, 개인의 수면 리듬과 낮 시간의 피로 양상, 스트레스 상황, 전반적인 긴장도를 함께 확인합니다.
 

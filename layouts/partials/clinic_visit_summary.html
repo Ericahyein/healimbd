@@ -32,7 +32,7 @@
       </div>
       {{ if not .Params.patient_flow_version }}<div>
         <dt>첫 방문 준비</dt>
-        <dd>증상 시작 시점과 변화, 기존 검사 결과, 복용 약의 이름·용량을 준비해 주세요. 검사는 증상과 진료 이력에 따라 필요한 경우에 선택합니다.</dd>
+        <dd>증상 시작 시점과 변화, 기존 검사 결과, 복용 약의 이름·용량을 준비해 주세요. {{ partial "first_visit_assessment_text.html" "general" }}</dd>
       </div>{{ end }}
     </dl>
     {{ if $isCondition }}
