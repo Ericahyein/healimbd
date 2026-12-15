@@ -1849,5 +1849,16 @@
     "topicAngle": "urgency-without-diarrhea",
     "title": "[용인 과민성대장증후군] 설사는 아닌데 갑자기 화장실이 급해질 때",
     "slug": "yongin-main-ibs-urgency-without-diarrhea"
+  },
+  {
+    "publishDate": "2026-12-16T04:27:38.427+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "tic",
+    "topicAngle": "vocal-tic-social-response",
+    "title": "[성남 틱장애] 음성틱 때문에 주변의 시선이 신경 쓰일 때 설명하는 방법",
+    "slug": "seongnam-main-tic-vocal-tic-social-response"
   }
 ]
