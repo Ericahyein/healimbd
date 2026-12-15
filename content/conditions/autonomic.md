@@ -173,7 +173,7 @@ patient_guide_key: autonomic
 <article class="reference-card"><span class="reference-card-number">01</span><h3>개인 상태를 살피는 맞춤 한약</h3>
 <div class="reference-copy"><p>증상과 수면·소화·식사·피로, 건강 상태와 기존 복용 정보를 종합해 처방의 적용 여부를 상담합니다. 한약도 이상반응과 다른 약과의 상호작용을 고려하며 개인별로 경과를 확인합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>상태와 협조도를 고려하는 침구 치료</h3>
 <div class="reference-copy"><p>전반적인 몸 상태와 긴장·통증 등 동반 불편을 진찰하고 적용 여부와 방법을 설명합니다. 연령과 치료에 대한 두려움, 진행 중 불편도 함께 고려합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>호흡·수면·식사와 생활 관리</h3>
-<div class="reference-copy"><p>증상이 나타나는 상황과 생활 리듬을 확인하고 감당할 수 있는 조정을 상의합니다. 생활 상담을 전문 인지행동치료나 특정 기법의 프로그램과 동일하게 설명하지 않습니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>기존 치료 존중과 병행 진료</h3>
+<div class="reference-copy"><p>증상이 나타나는 상황과 생활 리듬을 확인하고 일상에서 실천할 수 있는 조정을 상의합니다. 수면·피로·긴장과 생활의 불편을 함께 살펴 개인별 생활 관리 방향을 안내합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>기존 치료 존중과 병행 진료</h3>
 <div class="reference-copy"><p>처방약과 기존 치료의 효과·불편을 확인하며 임의로 줄이거나 중단하지 않습니다. 필요한 전문 치료와 원인 평가를 우선 또는 병행할 수 있습니다.</p></div></article>
 </div>
 <div class="reference-callout" id="autonomic-follow-up"><p>경과에서는 증상의 빈도·강도뿐 아니라 수면, 학업·업무·이동·관계의 변화와 치료 후 불편을 함께 확인합니다. 하루의 변화로 효과를 단정하지 않고 필요하면 계획과 추가 평가를 조정합니다. 치료 반응과 기간은 개인마다 다릅니다.</p></div>

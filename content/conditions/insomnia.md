@@ -47,8 +47,8 @@ faq:
   answer: 앱이나 웨어러블 점수만으로 진단하지 않습니다. 잠잘 기회, 실제 수면 양상과 낮 기능, 기기의 측정 한계를 함께 살펴야 합니다.
 - question: 수면다원검사를 모두 받아야 하나요?
   answer: 모든 불면에 필요한 것은 아닙니다. 코골이·무호흡·심한 낮 졸림 등 다른 수면질환이 의심되는 경우 관련 진료에서 검사 필요성을 판단합니다.
-- question: 한약을 먹기 시작하면 수면제를 바로 끊나요?
-  answer: 바로 끊지 않습니다. 약 종류와 복용 기간에 따라 갑작스러운 중단은 반동성 불면이나 금단 증상을 만들 수 있어 처방 의료진과 감량 여부와 속도를 상의합니다. 한의 진료에서도 현재 복용 정보와 다음 날의 불편을 확인하고 병행 여부와 주의사항을 상담합니다.
+- question: 불면증 진료 전에 현재 복용 중인 약을 알려야 하나요?
+  answer: 처방약·일반약·영양제·다른 한약의 이름과 용량, 복용 기간과 시각을 알려 주세요. 복용 이후 잠드는 과정과 밤중 각성, 다음 날 졸림이 어떻게 달라졌는지도 함께 확인합니다. 기존 약을 임의로 줄이거나 중단하지 않고, 조정이 필요하면 처방 의료진과 상의합니다. 분당점에서는 이 정보와 검사·진찰 내용을 바탕으로 개인별 진료 계획을 세웁니다.
 - question: 하루 못 잔 뒤 일찍 누워 오래 버텨야 하나요?
   answer: 잠을 만회하려는 행동이 다음 수면 리듬과 취침 긴장에 영향을 줄 수 있습니다. 기상·낮잠·침대에서 깨어 있는 시간을 함께 보고, 조정 방법은 건강 상태와 안전을 고려해 상담합니다.
 featured_column: "/blog/bundang-insomnia-sleep-disorder-cure/"
@@ -155,10 +155,10 @@ patient_guide_key: insomnia
 <p>불안과 긴장이 잠드는 시간을 어렵게 만들고, 수면 부족이 다시 피로와 신체 감각의 부담을 높일 수 있습니다. 다만 함께 나타난다는 이유로 모두 같은 원인이라고 판단하지 않습니다.</p>
 <p>심한 코골이와 숨멎음, 자다가 숨이 차서 깨는 모습, 낮에 참기 어려운 졸림이 있다면 수면무호흡 등 평가를 고려합니다. 밤에 가만히 있을 때 다리를 움직이고 싶은 불편이 심해지는지, 통증·배뇨·역류 때문에 깨는지도 확인합니다. 필요하면 수면의학 진료와 검사를 안내하며, 분당점의 뇌기능 평가가 수면다원검사를 대신하는 것은 아닙니다.</p>
 </div></section>
-<section class="reference-section" data-reference-section="medicine" id="insomnia-medicine"><h2>수면제 없이 불면증을 치료할 수 있나요? (수면제 부작용 및 감량)</h2>
+<section class="reference-section" data-reference-section="medicine" id="insomnia-medicine"><h2>기존 복용 정보는 왜 함께 확인하나요?</h2>
 <div class="reference-copy">
-<p>불면증 인지행동치료(CBT-I)는 수면에 대한 생각, 자극조절, 침대에 머무는 시간과 이완 등을 구조적으로 다루는 치료입니다. 만성 불면의 중요한 치료 선택지이며, 일반적인 생활 관리 조언과는 구분합니다. 구체적인 적용은 관련 경험이 있는 전문가와 상담합니다.</p>
-<p>약의 이름·용량·복용 기간, 먹는 시각과 효과, 다음 날 졸림을 알려 주세요. 약을 갑자기 줄이거나 건너뛰면 반동성 불면 등 불편이 생길 수 있어 감량 여부와 속도는 처방 의료진이 개인 상태에 맞게 정합니다. 한약·일반약·보조제를 함께 사용할 때도 전체 복용 목록을 확인합니다.</p>
+<p>불면증 진료에서는 잠들기까지 걸리는 시간과 밤중 각성, 기상 후 피로뿐 아니라 현재 받고 있는 진료와 복용 정보를 함께 확인합니다. 기존 수면 평가 결과나 수면일지가 있다면 가져와 주세요. 검사 결과와 문진·설진·복진·진맥 내용을 바탕으로 개인별 한약·침구 치료 및 생활 관리 방향을 상담합니다.</p>
+<p>현재 복용 중인 처방약·일반약·영양제·다른 한약의 이름과 용량, 복용 기간과 시각, 복용 후의 변화를 알려 주세요. 기존 약을 임의로 줄이거나 중단하지 않고, 조정이 필요하면 처방 의료진과 상의합니다. 복용 이후 다음 날 졸림이나 다른 불편이 생겼다면 진료 시 함께 말씀해 주세요.</p>
 </div></section>
 <section class="reference-section" data-reference-section="treatment" id="insomnia-treatment"><h2>해아림한의원 분당점 1:1 맞춤 진료와 치료</h2>
 <div class="reference-copy">
@@ -167,8 +167,8 @@ patient_guide_key: insomnia
 <article class="reference-card"><span class="reference-card-number">01</span><h3>개인 상태를 살피는 맞춤 한약</h3>
 <div class="reference-copy"><p>증상과 수면·소화·식사·피로, 건강 상태와 기존 복용 정보를 종합해 처방의 적용 여부를 상담합니다. 한약도 이상반응과 다른 약과의 상호작용을 고려하며 개인별로 경과를 확인합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">02</span><h3>상태와 협조도를 고려하는 침구 치료</h3>
 <div class="reference-copy"><p>전반적인 몸 상태와 긴장·통증 등 동반 불편을 진찰하고 적용 여부와 방법을 설명합니다. 연령과 치료에 대한 두려움, 진행 중 불편도 함께 고려합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">03</span><h3>수면과 생활 리듬 상담</h3>
-<div class="reference-copy"><p>취침·기상과 낮잠·카페인, 잠에 대한 걱정과 낮 기능을 함께 봅니다. 일반 수면위생 상담과 전문 CBT-I는 구분하며 필요한 치료 선택지를 상의합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>수면제 병행·감량 상담</h3>
-<div class="reference-copy"><p>약 이름·용량·기간과 효과, 다음 날 졸림을 확인합니다. 감량 여부와 속도는 처방 의료진과 상의하며 한약을 시작했다고 수면제를 바로 끊지 않습니다.</p></div></article>
+<div class="reference-copy"><p>취침·기상과 낮잠·카페인, 잠에 대한 걱정과 낮 기능을 함께 봅니다. 수면일지와 생활 패턴을 참고해 일상에서 실천할 수 있는 수면·생활 관리 방향을 상의합니다.</p></div></article><article class="reference-card"><span class="reference-card-number">04</span><h3>기존 복용 정보 확인과 진료 계획</h3>
+<div class="reference-copy"><p>약 이름·용량·복용 기간과 이후 변화, 다음 날 졸림을 확인하고 검사·진찰 내용과 함께 살펴 진료 계획을 세웁니다. 기존 약의 조정이나 중단은 처방 의료진과 상의합니다.</p></div></article>
 </div>
 <div class="reference-callout" id="insomnia-follow-up"><p>경과에서는 증상의 빈도·강도뿐 아니라 수면, 학업·업무·이동·관계의 변화와 치료 후 불편을 함께 확인합니다. 하루의 변화로 효과를 단정하지 않고 필요하면 계획과 추가 평가를 조정합니다. 치료 반응과 기간은 개인마다 다릅니다.</p></div>
 </div></section>
