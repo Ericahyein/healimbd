@@ -22,12 +22,12 @@ const visit = section('분당점 위치와 예약 안내');
 assert(records && clinic && warnings && visit);
 assert(body.includes('모든 환자가 내시경을 받아야 하는 것은 아니며'));
 assert(body.includes('내시경이 정상이라는 사실만으로 과민성대장증후군을 진단하지도 않습니다'));
-// This checks the unchanged historical article, not current publisher copy.
-assert(clinic.includes('검사 하나로 질환이나 원인을 확정하지 않으며'));
+assert(clinic.includes(firstVisitGuidance('ibs')));
+assert(clinic.includes('검사 하나로 질환이나 원인을 확정하지 않습니다.'));
 assert(clinic.includes('염증성 장질환, 감염이나 암을 확인하는 소화기 검사를 대신하지 않습니다'));
 assert(condition.includes('염증성 장질환, 감염이나 암을 확인하는 검사를 대신하지 않습니다'));
 assert(checkClinicFacts(body, 'ibs').valid);
-for (const step of ['증상과 생활 영향 확인', '기존 평가와 복용 정보 검토', '필요한 참고 평가 선택', '개인별 진료 방향 상담']) assert(clinic.includes(step));
+for (const step of ['증상과 생활 영향 확인', '기존 평가와 복용 정보 검토', '초진 검사 결과 확인', '개인별 진료 방향 상담']) assert(clinic.includes(step));
 assert(clinic.includes('복용 중인 약의 이름·용량·복용 횟수'));
 assert(clinic.includes('상호작용 확인이나 기존 약 조정이 필요하면') && clinic.includes('관련 의료진과 협의'));
 assert(checkEditorialFraming(clinic).valid, 'clinic guidance must separate medication safety cooperation from permission to receive Korean medicine');
@@ -49,7 +49,9 @@ assert(visit.includes('정자역 3번 출구') && visit.includes('무료 주차'
 for (const link of ['/location/', '/philosophy/', '/inquiry/']) assert(visit.includes(`](${link})`));
 assert(condition.includes(`featured_column: "/blog/${slug}/"`));
 assert(markdown.includes('date: 2026-09-26T22:00:03.424+09:00'));
-assert(new Date(markdown.match(/^lastmod: (.+)$/m)[1]) > new Date('2026-10-02T16:50:00+09:00'), 'content refresh must update modification time while preserving original publication date');
+const modified = markdown.match(/^lastmod: (.+)$/m)[1].trim().replace(/^(['"])(.*)\1$/, '$2');
+const modifiedTimestamp = Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(modified) ? modified + 'T00:00:00+09:00' : modified);
+assert(modifiedTimestamp > new Date('2026-10-02T16:50:00+09:00'), 'content refresh must update modification time while preserving original publication date');
 assert(markdown.includes('article_review_status: "source_based"') && !markdown.includes('medical_information_reviewer:'));
 for (const rule of ['내시경 정상만으로', '음식과 증상의 시간 관계', '기존 처방약을 임의로 중단', '재도입', '한약·침구 치료 효과의 근거']) assert(knowledge.specificRules.some(item => item.includes(rule)));
 const prepared = prepareArticleKnowledge(knowledge, { disease: { id: 'ibs' }, topicAngle: { id: 'morning-diarrhea' } });
@@ -76,7 +78,7 @@ if (process.argv[2]) {
   const article = scripts.flatMap(m => JSON.parse(m[2])['@graph'] || []).find(n => n['@type'] === 'Article');
   assert(article && article.author.name === '해아림한의원 의료 콘텐츠팀');
   assert(article.datePublished.startsWith('2026-09-26'));
-  assert.strictEqual(new Date(article.dateModified).getTime(), new Date(markdown.match(/^lastmod: (.+)$/m)[1]).getTime(), 'rendered revision date must follow the source');
+  assert.strictEqual(new Date(article.dateModified).getTime(), modifiedTimestamp, 'rendered revision date must follow the source');
   assert(!article.reviewedBy && !article.contributor);
   assert(html.includes(`https://healimbd.com/blog/${slug}/`));
   const pillar = fs.readFileSync(path.join(output, 'conditions/ibs/index.html'), 'utf8');

@@ -5,6 +5,11 @@ const path = require('path');
 const output = path.resolve(process.argv[2] || 'public');
 const html = slug => fs.readFileSync(path.join(output, 'blog', slug, 'index.html'), 'utf8');
 const team = '해아림한의원 의료 콘텐츠팀';
+const frontMatterTimestamp = value => {
+  const date = value.trim().replace(/^(['"])(.*)\1$/, '$2');
+  // Hugo interprets a date without a time in the site's Asia/Seoul timezone.
+  return Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(date) ? date + 'T00:00:00+09:00' : date);
+};
 // Hugo minification may remove optional attribute quotes.
 const attributes = tag => Object.fromEntries([...tag.matchAll(/([^\s=]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)]
   .map(match => [match[1], match[2] ?? match[3] ?? match[4]]));
@@ -45,7 +50,7 @@ for (const [slug, pillar] of [
   assert(!article.contributor && !article.reviewedBy, `${slug}: schema may not invent medical review`);
   assert(article.datePublished.startsWith('2026-08-31'), `${slug}: original publication date must remain`);
   const modified = fs.readFileSync(path.join('content/blog', `${slug}.md`), 'utf8').match(/^lastmod: (.+)$/m)[1];
-  assert.strictEqual(new Date(article.dateModified).getTime(), new Date(modified).getTime(), `${slug}: schema must reflect the current revision date`);
+  assert.strictEqual(new Date(article.dateModified).getTime(), frontMatterTimestamp(modified), `${slug}: schema must reflect the current revision date`);
   assert(new Date(article.dateModified) >= new Date('2026-10-01'), `${slug}: substantial revision date required`);
   assert(tags(text, 'link').some(tag => tag.rel === 'canonical' && tag.href === `https://healimbd.com/blog/${slug}/`), `${slug}: indexed address must remain canonical`);
   assert(tags(text, 'a').some(tag => tag.href === `/conditions/${pillar}/`), `${slug}: direct condition link required`);
@@ -77,7 +82,7 @@ for (const [slug, published, pillar] of [
   assert(!article.contributor && !article.reviewedBy, `${slug}: rewritten article must not claim unverified physician review`);
   assert(article.datePublished.startsWith(published));
   const sourceModified = fs.readFileSync(path.join('content/blog', `${slug}.md`), 'utf8').match(/^lastmod: (.+)$/m)[1];
-  assert.strictEqual(new Date(article.dateModified).getTime(), new Date(sourceModified).getTime());
+  assert.strictEqual(new Date(article.dateModified).getTime(), frontMatterTimestamp(sourceModified));
   assert(tags(text, 'link').some(tag => tag.rel === 'canonical' && tag.href === `https://healimbd.com/blog/${slug}/`));
   assert(tags(text, 'a').some(tag => tag.href === pillar));
   const tables = [...text.matchAll(/<table\b[^>]*>[\s\S]*?<\/table>/g)];

@@ -109,6 +109,19 @@ async function testGwangju91Reproduction() {
         title: `[테스트 ${region.displayName} 불안장애] 후보 점수 고정용 이력`,
         publishDate: '2026-10-01T09:00:00+09:00'
       })),
+    // Keep the three eligible ADHD angles in this fixture stable when the
+    // production catalog grows. The rotation must start on the collision and
+    // still have two distinct topics available to exercise fallback.
+    ...diseaseTaxonomy.diseases
+      .find(disease => disease.id === 'adhd').topicAngles
+      .filter(angle => !['adult-work-mistakes', 'child-impulsivity', 'driving-distraction'].includes(angle.id))
+      .map(angle => ({
+        geoId: 'fixture-adhd',
+        parentRegion: 'fixture',
+        disease: 'adhd',
+        topicAngle: angle.id,
+        publishDate: '2026-01-01T09:00:00+09:00'
+      })),
     ...diseaseTaxonomy.diseases
       .filter(disease => disease.id !== 'adhd')
       .map(disease => ({

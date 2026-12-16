@@ -25,7 +25,7 @@ for (const symptom of ['회복되지', '가슴 통증', '운동하는 도중', '
 assert(emergency.includes(kdca) && emergency.includes(nhs), 'claims need relevant sources in the explanation');
 assert(!emergency.includes('1분') && !emergency.includes('순환기내과'), 'an unresponsive person may not be told to wait or book outpatient care');
 assert(followup.includes('처음 의식을 잃었거나') && followup.includes('가족력'));
-assert(body.includes('검사 하나로 질환이나 원인을 확정하지 않으며'));
+assert(body.includes('검사 하나로 질환이나 원인을 확정하지 않습니다.'));
 assert(body.includes('이러한 참고 검사는 실신 원인을 확진하거나 심전도, 기립성 혈압, 심장·신경계 평가를 대신하지 않습니다'));
 assert(condition.includes('어지럼 원인을 확진하거나 전정기능검사·영상검사·심장 평가를 대신하지 않습니다'));
 assert(condition.includes('심전도 등 필요한 원인 평가를 대신하지 않습니다'));
@@ -46,7 +46,9 @@ const validation = validateArticleContent({ title: markdown.match(/^title: "(.+)
 assert.deepStrictEqual(validation.errors.filter(error => /verified medical sources|Topic evidence|explanation|Clinic facts/.test(error)), []);
 assert(markdown.includes('article_review_status: "source_based"') && !markdown.includes('medical_information_reviewer:'));
 assert(markdown.includes('date: 2026-09-30T14:25:20.132+09:00'));
-assert(markdown.includes('lastmod: 2026-10-02T15:16:00+09:00'));
+const lastmod = markdown.match(/^lastmod: (.+)$/m)?.[1].trim();
+assert(lastmod && /^\d{4}-\d{2}-\d{2}/.test(lastmod), 'revision date is required');
+assert(lastmod.slice(0, 10) >= '2026-10-02', 'the revision date must preserve the guidance update');
 
 if (process.argv[2]) {
   const output = path.resolve(process.argv[2]);
@@ -66,7 +68,7 @@ if (process.argv[2]) {
   const scripts = [...html.matchAll(/(<script\b[^>]*>)([\s\S]*?)<\/script>/g)].filter(m => attributes(m[1]).type === 'application/ld+json');
   const article = scripts.flatMap(m => JSON.parse(m[2])['@graph'] || []).find(n => n['@type'] === 'Article');
   assert(article && article.author.name === '해아림한의원 의료 콘텐츠팀');
-  assert(article.datePublished.startsWith('2026-09-30') && article.dateModified.startsWith('2026-10-02'));
+  assert(article.datePublished.startsWith('2026-09-30') && article.dateModified.startsWith(lastmod.slice(0, 10)));
   assert(!article.reviewedBy && !article.contributor);
   assert(html.includes(`https://healimbd.com/blog/${slug}/`));
   const pillar = fs.readFileSync(path.join(output, 'conditions/syncope/index.html'), 'utf8');

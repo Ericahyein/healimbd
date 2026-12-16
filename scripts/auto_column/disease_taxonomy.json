@@ -107,6 +107,21 @@
           "id": "self-esteem-peer-stress",
           "titleSuffix": "틱으로 놀림을 받거나 자신감이 떨어질 때 살펴볼 점",
           "focus": "또래 관계와 정서 부담, 학교 대응, 추가 지원이 필요한 신호"
+        },
+        {
+          "id": "tic-quiet-one-to-one-setting",
+          "titleSuffix": "집에서 보이던 틱이 진료실에서는 잘 보이지 않을 때",
+          "focus": "짧은 진료 관찰과 평소 양상의 차이, 여러 날의 구체적인 상황과 빈도 전달"
+        },
+        {
+          "id": "tic-mouth-jaw-movements",
+          "titleSuffix": "입을 벌리거나 턱을 움직이는 행동이 반복될 때",
+          "focus": "턱 움직임의 형태, 식사나 말하기와의 관계, 통증이나 턱관절 불편이 함께 있을 때 확인할 점"
+        },
+        {
+          "id": "tic-vocal-versus-language-repetition",
+          "titleSuffix": "같은 말이나 소리를 반복하는 아이에게서 무엇을 살펴볼까요",
+          "focus": "의사소통 중 반복과 갑작스러운 소리의 맥락, 말의 형태와 발생 시점 관찰"
         }
       ]
     },
@@ -217,6 +232,21 @@
           "id": "parent-teacher-observation",
           "titleSuffix": "보호자와 교사가 ADHD 관찰 내용을 공유할 때 필요한 항목",
           "focus": "환경별 행동 차이, 구체적 사례, 비교 가능한 관찰 기록"
+        },
+        {
+          "id": "adhd-reading-retention",
+          "titleSuffix": "책을 읽는데 줄을 놓치고 앞 내용이 기억나지 않을 때",
+          "focus": "읽기 정확도와 내용 이해의 차이, 흥미와 글 길이에 따른 변화, 읽기 어려움과 주의 문제 평가"
+        },
+        {
+          "id": "adhd-conversation-turn-taking",
+          "titleSuffix": "친구 말을 자꾸 끊는 아이와 대화 차례를 연습하는 방법",
+          "focus": "말 끊기가 나타나는 상황, 차례를 알아차릴 수 있는 신호, 놀이와 대화에서의 관찰"
+        },
+        {
+          "id": "adhd-adult-household-paperwork",
+          "titleSuffix": "고지서와 신청 서류를 놓치는 일이 반복될 때",
+          "focus": "서류 수신부터 처리까지 빠뜨리는 지점, 가정의 행정 업무에서 나타나는 기능 부담과 정리 방법"
         }
       ]
     },
@@ -322,6 +352,21 @@
           "id": "panic-episode-diary",
           "titleSuffix": "공황발작 전후 상황을 진료 전에 어떻게 기록할까요",
           "focus": "시작 시점, 신체 증상, 지속 시간, 회복과 회피 기록"
+        },
+        {
+          "id": "panic-public-speaking-no-judgment",
+          "titleSuffix": "발표 중 갑자기 숨이 찰 때 공황과 발표 불안을 어떻게 설명할까요",
+          "focus": "타인의 평가에 대한 두려움과 갑작스러운 신체 감각에 대한 두려움, 발표 외 상황의 증상 유무"
+        },
+        {
+          "id": "panic-choking-sensation-with-meals",
+          "titleSuffix": "목이 막히는 느낌이 들 때 공황과 삼킴 불편을 어떻게 구분해 설명할까요",
+          "focus": "실제 음식이나 물을 삼킬 때의 불편과 긴장 상황의 목 감각, 반복되는 삼킴 문제의 별도 평가"
+        },
+        {
+          "id": "panic-after-episode-at-work",
+          "titleSuffix": "공황 증상이 지나간 뒤 업무에 복귀하기 어려울 때",
+          "focus": "발작 이후 남는 부담과 업무 복귀 시점, 필요한 휴식이나 근무 환경 조정을 상담할 때 전할 정보"
         }
       ]
     },
@@ -422,6 +467,21 @@
           "id": "first-visit-anxiety-notes",
           "titleSuffix": "불안 증상으로 처음 진료받을 때 무엇을 정리해 가면 좋을까요",
           "focus": "증상 시작과 빈도, 유발 상황, 기능 저하와 복용 정보"
+        },
+        {
+          "id": "anxiety-money-worry-daily-life",
+          "titleSuffix": "생활비 걱정이 하루 대부분을 차지할 때 무엇을 살펴볼까요",
+          "focus": "실제 생활비 부담과 걱정을 멈추기 어려운 정도, 다른 주제로 번지는 걱정, 일과 휴식에 미치는 영향"
+        },
+        {
+          "id": "anxiety-restlessness-on-days-off",
+          "titleSuffix": "쉬는 날에도 안절부절못해 쉬기 어려울 때",
+          "focus": "일정이 없는 시간에도 이어지는 초조함과 이완의 어려움, 근무일과 휴일의 차이, 일상 영향"
+        },
+        {
+          "id": "anxiety-sharing-worry-with-family",
+          "titleSuffix": "걱정이 오래 이어질 때 가족에게 어떻게 설명하면 좋을까요",
+          "focus": "걱정이 여러 일에 걸쳐 반복되는 양상, 일상에서 어려운 점을 구체적으로 전달하는 법, 가족에게 요청할 수 있는 지원"
         }
       ]
     },
@@ -527,6 +587,21 @@
           "id": "sleep-visit-diary",
           "titleSuffix": "불면증 진료 전에 수면 일지에 꼭 적어야 할 항목",
           "focus": "취침·기상·각성·낮잠·카페인·약물 기록"
+        },
+        {
+          "id": "sleep-bed-partner-movement",
+          "titleSuffix": "옆 사람의 움직임이나 소리 때문에 밤마다 잠이 깨는 경우",
+          "focus": "수면 방해 요인과 자연 각성 구분, 잠자리 환경과 동반 수면 문제 확인"
+        },
+        {
+          "id": "sleep-pain-awakening-pattern",
+          "titleSuffix": "밤중에 통증 때문에 깨는 일이 반복될 때 무엇을 기록할까요",
+          "focus": "깨기 전 통증과 깬 뒤 느끼는 통증의 구분, 자세와 부위 기록, 수면 문제와 통증을 함께 평가하는 이유"
+        },
+        {
+          "id": "sleep-enough-hours-unrefreshed",
+          "titleSuffix": "충분히 잔 것 같은데 아침마다 개운하지 않을 때",
+          "focus": "실제 수면 시간과 개운함의 차이, 주간 졸림과 피로 구분, 평가할 수면 관련 요인"
         }
       ]
     },
@@ -632,6 +707,21 @@
           "id": "autonomic-visit-checklist",
           "titleSuffix": "여러 자율신경 증상을 진료 전에 어떻게 정리할까요",
           "focus": "자세·식사·시간대별 증상, 복용약과 병력, 진료용 체크리스트"
+        },
+        {
+          "id": "autonomic-dry-mouth-with-gut-changes",
+          "titleSuffix": "입 마름과 배변 변화가 비슷한 시기에 시작됐을 때",
+          "focus": "두 증상의 시작 순서와 동반 변화 기록, 구강과 소화기 원인을 함께 살피는 진료 방향"
+        },
+        {
+          "id": "autonomic-heart-rate-wearable-context",
+          "titleSuffix": "스마트워치 심박수와 몸에서 느끼는 두근거림이 다를 때",
+          "focus": "기기 측정값과 자각 증상 기록을 맞추는 방법, 활동이나 측정 조건, 진료에 가져갈 정보"
+        },
+        {
+          "id": "autonomic-daytime-rest-temperature",
+          "titleSuffix": "실내에서 가만히 있어도 몸의 온도감이 크게 달라질 때",
+          "focus": "체온계 값과 체감의 차이, 환경과 동반 증상 기록, 체온 변화의 다른 원인을 함께 살피는 이유"
         }
       ]
     },
@@ -727,6 +817,21 @@
           "id": "treatment-response-log",
           "titleSuffix": "다한증 치료 전후 생활 불편을 어떻게 비교해 기록할까요",
           "focus": "발한 부위와 빈도, 활동 제한, 부작용과 만족도 기록"
+        },
+        {
+          "id": "sweating-wet-gloves-work",
+          "titleSuffix": "손에 땀이 많아 작업용 장갑을 오래 끼기 어려울 때",
+          "focus": "보호장비 착용과 작업 안전, 장갑 안 습기와 피부 불편, 업무 중 생기는 제한"
+        },
+        {
+          "id": "sweating-sock-shoe-choices",
+          "titleSuffix": "발에 땀이 많을 때 양말과 신발을 어떻게 고를까요",
+          "focus": "습기와 마찰을 줄이는 신발 및 양말 선택, 건조와 교체 습관, 피부 증상이 반복될 때 점검"
+        },
+        {
+          "id": "sweating-underarm-product-labels",
+          "titleSuffix": "겨드랑이 땀 관리 제품을 고를 때 표시에서 무엇을 볼까요",
+          "focus": "향이나 냄새 관리 표시와 발한 억제 표시의 차이, 사용 부위와 피부 자극 확인"
         }
       ]
     },
@@ -929,6 +1034,21 @@
           "id": "dizziness-vs-vertigo",
           "titleSuffix": "빙글도는 어지럼과 쓰러질 듯한 어지럼은 어떻게 다를까요",
           "focus": "회전감과 실신감의 표현, 동반 증상, 원인별 진료 방향"
+        },
+        {
+          "id": "syncope-family-history-before-visit",
+          "titleSuffix": "실신 진료 전에 가족의 심장질환 병력을 확인하는 이유",
+          "focus": "가족 병력에서 진료에 전할 정보와 개인의 실신 상황을 구체화하는 방법"
+        },
+        {
+          "id": "syncope-tilt-test-questions",
+          "titleSuffix": "실신 평가에서 기립경사검사를 안내받았다면 무엇을 물어볼까요",
+          "focus": "검사의 목적과 진료 전에 확인할 준비 사항, 검사 결과를 병력과 함께 해석하는 이유"
+        },
+        {
+          "id": "syncope-workplace-recovery-plan",
+          "titleSuffix": "실신을 겪은 뒤 현장 업무로 돌아가기 전에 확인할 점",
+          "focus": "사다리나 기계 주변의 업무 위험, 안전한 업무 복귀를 위해 의료진과 상의할 항목"
         }
       ]
     },
