@@ -469,19 +469,19 @@
           "focus": "증상 시작과 빈도, 유발 상황, 기능 저하와 복용 정보"
         },
         {
-          "id": "anxiety-social-event-replay",
-          "titleSuffix": "모임이 끝난 뒤 내가 한 말을 계속 되짚게 될 때",
-          "focus": "대화가 끝난 후의 반복 생각, 실제 피드백과 추측 구분, 다음 관계에 미치는 영향"
+          "id": "anxiety-money-worry-daily-life",
+          "titleSuffix": "생활비 걱정이 하루 대부분을 차지할 때 무엇을 살펴볼까요",
+          "focus": "실제 생활비 부담과 걱정을 멈추기 어려운 정도, 다른 주제로 번지는 걱정, 일과 휴식에 미치는 영향"
         },
         {
-          "id": "anxiety-health-search-cycle",
-          "titleSuffix": "몸이 조금만 불편해도 건강 정보를 계속 검색하게 될 때",
-          "focus": "신체 변화와 검색 행동을 각각 기록하는 법, 검색으로 인한 불안과 생활 영향, 증상에 맞는 진료"
+          "id": "anxiety-restlessness-on-days-off",
+          "titleSuffix": "쉬는 날에도 안절부절못해 쉬기 어려울 때",
+          "focus": "일정이 없는 시간에도 이어지는 초조함과 이완의 어려움, 근무일과 휴일의 차이, 일상 영향"
         },
         {
-          "id": "anxiety-asking-for-help",
-          "titleSuffix": "도움을 부탁할 일이 생길 때마다 혼자 버티게 된다면",
-          "focus": "거절을 예상하는 불안과 도움을 미루는 패턴, 실제 요청이 필요한 상황을 구체화하기"
+          "id": "anxiety-sharing-worry-with-family",
+          "titleSuffix": "걱정이 오래 이어질 때 가족에게 어떻게 설명하면 좋을까요",
+          "focus": "걱정이 여러 일에 걸쳐 반복되는 양상, 일상에서 어려운 점을 구체적으로 전달하는 법, 가족에게 요청할 수 있는 지원"
         }
       ]
     },
