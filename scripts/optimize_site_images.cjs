@@ -40,4 +40,8 @@ const variants = [
       .resize(width, width).webp({ quality: 95, effort: 6 })
       .toFile(path.join(destination, 'user-profile-icon-' + width + '.webp'));
   }
+  // Small review cards keep the exact 682:1024 portrait ratio at half resolution.
+  await sharp(path.join(root, 'static/images/doctor-son-profile.webp'))
+    .resize(341, 512).webp({ quality: 95, effort: 6 })
+    .toFile(path.join(destination, 'doctor-son-profile-341.webp'));
 })().catch(error => { console.error(error); process.exitCode = 1; });

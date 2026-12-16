@@ -45,7 +45,7 @@ console.log('✅ Home image dimensions, loading intent, and WebP safeguards pass
 const sharp = require('sharp');
 (async () => {
   const head = fs.readFileSync('layouts/partials/head_seo.html', 'utf8');
-  assert(head.includes('if $isHome') && head.includes('fetchpriority="high"') && head.includes('images/healim_open_hand_hero.webp'), 'Only the home hero receives the high-priority preload');
+  assert(head.includes('if $isHome') && head.includes('fetchpriority="high"') && head.includes('images/healim_open_hand_hero.webp'), 'The home hero retains its high-priority preload');
   for (const file of ['layouts/_default/baseof.html', ...homeTemplates, 'functions/inquiry/[id].js']) {
     const source = fs.readFileSync(file, 'utf8');
     assert(source.includes('pretendard-dynamic-subset.min.css'), file + ': retain Pretendard with demand-loaded character subsets');
@@ -72,5 +72,9 @@ const sharp = require('sharp');
     }
     assert(fs.statSync('static/images/responsive/' + name + '.webp').size < fs.statSync('static/images/' + name + '.png').size, name + ': actual byte reduction');
   }
+  const portrait = await sharp('static/images/doctor-son-profile.webp').metadata();
+  const smallPortrait = await sharp('static/images/responsive/doctor-son-profile-341.webp').metadata();
+  assert.strictEqual(smallPortrait.width * portrait.height, smallPortrait.height * portrait.width, 'Review-card photo preserves the original portrait ratio');
+  assert(fs.statSync('static/images/responsive/doctor-son-profile-341.webp').size < fs.statSync('static/images/doctor-son-profile.webp').size, 'Review-card photo actually saves bytes');
   console.log('✅ Font delivery, responsive image ratios, and lossless logo pixels verified.');
 })().catch(error => { console.error(error); process.exitCode = 1; });

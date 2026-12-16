@@ -1,0 +1,14 @@
+{{/* Preserve the existing cascade exactly; reduce blocking stylesheet requests. */}}
+{{ $paths := slice "css/style.css" "css/treatment-menu-contrast.css" "css/modal-polish.css" }}
+{{ if eq .Section "areas" }}{{ $paths = $paths | append "css/area-guide.css" }}{{ end }}
+{{ if eq .Section "conditions" }}
+  {{ $paths = $paths | append "css/condition-page.css" }}
+  {{ if .Params.reference_layout }}{{ $paths = $paths | append "css/condition-reference.css" }}{{ end }}
+{{ end }}
+{{ if eq .Type "condition-local" }}{{ $paths = $paths | append "css/condition-local.css" }}{{ end }}
+{{ $paths = $paths | append "css/condition-editorial.css" "css/condition-patient-flow.css" "css/condition-design-refresh.css" }}
+{{ $styles := slice }}
+{{ range $paths }}{{ $styles = $styles | append (resources.Get .) }}{{ end }}
+{{ $target := printf "css/clinical-%s.css" (md5 (delimit $paths "|")) }}
+{{ $bundle := $styles | resources.Concat $target | resources.Minify | resources.Fingerprint }}
+<link rel="stylesheet" href="{{ $bundle.RelPermalink }}">
