@@ -38,6 +38,8 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 {{ if $isHome }}
 <link rel="preload" as="image" href="{{ "images/healim_open_hand_hero.webp" | relURL }}" type="image/webp" fetchpriority="high">
+{{ else if and (eq .Section "conditions") .IsPage }}
+{{ with .Params.image }}<link rel="preload" as="image" href="{{ . | relURL }}" type="image/webp" fetchpriority="high">{{ end }}
 {{ end }}
 
 <title>{{ $title }}</title>

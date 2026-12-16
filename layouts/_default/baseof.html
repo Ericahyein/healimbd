@@ -15,6 +15,9 @@
   <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
 
   <!-- Main Stylesheet (Cache-Busting Fingerprinted) -->
+  {{ if or (and (eq .Section "conditions") (not .IsSection)) (in (slice "condition-local" "area-condition") .Type) }}
+  {{ partial "clinical_styles.html" . }}
+  {{ else }}
   {{ $style := resources.Get "css/style.css" | resources.Minify | resources.Fingerprint }}
   <link rel="stylesheet" href="{{ $style.RelPermalink }}">
   {{ $menuContrast := resources.Get "css/treatment-menu-contrast.css" | resources.Minify | resources.Fingerprint }}
@@ -49,6 +52,7 @@
     <link rel="stylesheet" href="{{ $patientStyle.RelPermalink }}">
     {{ $designStyle := resources.Get "css/condition-design-refresh.css" | resources.Minify | resources.Fingerprint }}
     <link rel="stylesheet" href="{{ $designStyle.RelPermalink }}">
+  {{ end }}
   {{ end }}
 </head>
 <body class="{{ if eq .Type "condition-local" }}condition-local-body {{ end }}{{ if or (and (eq .Section "conditions") (not .IsSection)) (in (slice "condition-local" "area-condition") .Type) }}condition-editorial-body{{ end }}">
