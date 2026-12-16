@@ -31,9 +31,11 @@ regional_guides:
 condition_name: "틱장애"
 column_categories: ["tic","tourette"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "눈 깜빡임·얼굴 찡그림·킁킁거림·헛기침 등 소아청소년과 성인의 틱장애·뚜렛증후군을 진료합니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사와 충동성·주의력 검사, 총 4가지를 시행하고 검사 결과와 진찰을 바탕으로 진료 방향을 안내합니다."
 summary: "틱장애의 운동틱·음성틱 증상, 뚜렛증후군과의 구분, 진료가 필요한 시점과 분당점의 검사·치료 과정을 안내합니다."
 keywords:

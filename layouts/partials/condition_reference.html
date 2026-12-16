@@ -7,7 +7,7 @@
   {{ partial "condition_editorial_hero.html" . }}
   <div class="reference-shell">
     <div class="reference-article">
-      <div class="reference-supervision" aria-label="진료 및 의학적 검토 안내"><img src="{{ "images/doctor-son-profile.webp" | relURL }}" width="52" height="52" alt="손지웅 대표원장"><span class="reference-supervision-badge">{{ if $review.confirmed }}의학적 검토{{ else }}진료 안내{{ end }}</span><span>해아림한의원 분당점 <strong>{{ $info.doctor }}</strong>{{ if $review.confirmed }} · {{ $review.display_date }}{{ else }} · 의학적 검토 예정{{ end }}</span></div>
+      <div class="reference-supervision" aria-label="진료 및 의학적 검토 안내"><img src="{{ "images/doctor-son-profile.webp" | relURL }}" width="52" height="52" alt="손지웅 대표원장"><span class="reference-supervision-badge">{{ if $review.confirmed }}의학적 검토{{ else }}진료 안내{{ end }}</span><span>해아림한의원 분당점 <strong>{{ if $review.confirmed }}<a href="{{ "/philosophy/#doctor-jiwoong-son" | relURL }}">{{ $review.reviewer }}</a>{{ else }}{{ $info.doctor }}{{ end }}</strong>{{ if $review.confirmed }} · 검토일: <time datetime="{{ $review.date }}">{{ $review.display_date }}</time>{{ else }} · 의학적 검토 예정{{ end }}</span></div>
       <div class="reference-main-copy">
         {{ partial "condition_patient_intro.html" (dict "page" . "clinical" .) }}
         {{ .Content }}

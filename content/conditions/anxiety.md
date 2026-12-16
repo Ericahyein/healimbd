@@ -5,9 +5,11 @@ seo_title_exact: true
 condition_name: "불안장애·공포증"
 column_categories: ["anxiety","social_phobia"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "지속되는 걱정과 긴장, 사회불안·대인관계의 두려움이 수면과 일상에 미치는 영향을 살펴봅니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사 3가지를 시행하고 신체 불편과 생활의 변화도 함께 확인합니다."
 summary: "불안장애와 공포증의 주요 증상, 감별과 진료가 필요한 시점, 분당점의 검사·치료 과정을 안내합니다."
 keywords: ["불안장애", "불안장애 치료", "공포증", "사회불안", "대인기피증", "발표불안", "분당 불안장애", "판교 불안장애", "성남 불안장애", "용인 불안장애", "경기광주 불안장애"]

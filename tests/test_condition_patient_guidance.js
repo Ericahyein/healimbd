@@ -48,7 +48,9 @@ try {
   for (const slug of slugs) {
     write('content/conditions/' + slug + '.md', fs.readFileSync(path.join(root, 'content/conditions', slug + '.md'), 'utf8'));
   }
-  const sample = fs.readFileSync(path.join(root, 'content/conditions/tic.md'), 'utf8');
+  const sample = fs.readFileSync(path.join(root, 'content/conditions/tic.md'), 'utf8')
+    .replace(/^medical_review_status:.*\n/m, 'medical_review_status: "source_based"\n')
+    .replace(/^medical_(?:reviewer|reviewed_at):.*\n/gm, '');
   const sampleLastmod = sample.match(/^lastmod: (\d{4}-\d{2}-\d{2})$/m)[1];
   const variants = {
     reviewed: 'medical_review_status: "reviewed"\nmedical_reviewer: "손지웅 대표원장"\nmedical_reviewed_at: "2020-01-02"',
@@ -125,8 +127,13 @@ try {
     const meta = metaBlock(text);
     assert(meta && meta.includes('최종 수정:') && meta.includes(lastmod.replaceAll('-', '.')), slug + ': modification date must be visible');
     assert(meta.includes('의료 콘텐츠팀'), slug + ': visible author must match actual editing scope');
-    assert(!meta.includes('의학적 검토:') && !meta.includes('검토일:'), slug + ': no unconfirmed visible review');
-    assert(!('reviewedBy' in page) && !('lastReviewed' in page), slug + ': no unconfirmed schema review');
+    assert(/^medical_review_status: "reviewed"$/m.test(source), slug + ': confirmed review record');
+    assert(meta.includes('의학적 검토:') && meta.includes('검토일:') && meta.includes('2026.12.16'), slug + ': confirmed review is visible');
+    const reviewerLink = [...meta.matchAll(/<a\b[^>]*>/g)].map(match => attrs(match[0]));
+    assert(reviewerLink.some(link => link.href === '/philosophy/#doctor-jiwoong-son'), slug + ': reviewer links to the doctor profile');
+    assert.strictEqual(page.reviewedBy['@id'], 'https://healimbd.com/#doctor-jiwoong-son');
+    assert.strictEqual(page.lastReviewed, '2026-12-16');
+    assert(!text.includes('의학적 검토 예정'), slug + ': completed page must not retain a pending label');
     assert.strictEqual(page.author['@type'], 'Organization');
     assert.strictEqual(page.author.name, '해아림한의원 분당점 의료 콘텐츠팀');
     assert.strictEqual(page.dateModified, lastmod);
@@ -154,7 +161,7 @@ try {
   }
   const reviewed = html('reviewed');
   const reviewedPage = schemaPage(reviewed);
-  assert(metaBlock(reviewed).includes('의학적 검토: 손지웅 대표원장'));
+  assert(metaBlock(reviewed).replace(/<[^>]*>/g, '').includes('의학적 검토: 손지웅 대표원장'));
   assert(metaBlock(reviewed).includes('2020.01.02') && metaBlock(reviewed).includes(sampleLastmod.replaceAll('-', '.')));
   assert.strictEqual(reviewedPage.lastReviewed, '2020-01-02', 'medical review date stays independent of lastmod');
   assert.strictEqual(reviewedPage.dateModified, sampleLastmod);

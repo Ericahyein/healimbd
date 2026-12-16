@@ -5,9 +5,11 @@ seo_title_exact: true
 condition_name: "다한증"
 column_categories: ["hyperhidrosis"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "손·발·겨드랑이·얼굴의 과도한 땀이 언제, 어떤 상황에서 나타나는지 살펴봅니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사 3가지를 시행하고 발한 양상과 전반적인 몸 상태를 함께 확인해 진료 방향을 안내합니다."
 summary: "다한증의 부위별 증상과 원발성·이차성 구분, 진료가 필요한 시점 및 분당점의 치료 과정을 안내합니다."
 keywords: ["다한증", "다한증 치료", "손발 다한증", "안면 다한증", "전신 다한증", "분당 다한증", "판교 다한증", "성남 다한증", "용인 다한증", "경기광주 다한증"]
