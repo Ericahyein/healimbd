@@ -28,6 +28,7 @@ clinic_info:
   blog_url: 'https://blog.naver.com/peaceful_one'
   naver_map_client_id: 'g5wzgrvi9k' # NAVER Cloud Platform Maps Web Dynamic Map Client ID (ncpKeyId)
   naver_place_url: 'https://map.naver.com/p/entry/place/1272285133'
+  google_maps_url: 'https://maps.app.goo.gl/oR4h93J55jSNyY4z5'
   hours:
     - label: '월/수'
       days: ['Monday', 'Wednesday']
