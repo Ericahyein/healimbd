@@ -40,3 +40,37 @@ assert(header.includes('loading="eager" decoding="async"'), 'Above-the-fold bran
 assert(header.includes('loading="lazy" decoding="async"'), 'Hidden drawer/modal brand images must remain deferred');
 
 console.log('✅ Home image dimensions, loading intent, and WebP safeguards passed');
+
+// Delivery changes must preserve image geometry and all existing font weights.
+const sharp = require('sharp');
+(async () => {
+  const head = fs.readFileSync('layouts/partials/head_seo.html', 'utf8');
+  assert(head.includes('if $isHome') && head.includes('fetchpriority="high"') && head.includes('images/healim_open_hand_hero.webp'), 'Only the home hero receives the high-priority preload');
+  for (const file of ['layouts/_default/baseof.html', ...homeTemplates, 'functions/inquiry/[id].js']) {
+    const source = fs.readFileSync(file, 'utf8');
+    assert(source.includes('pretendard-dynamic-subset.min.css'), file + ': retain Pretendard with demand-loaded character subsets');
+    assert(!source.includes('/static/pretendard.min.css'), file + ': do not reload full Korean font files');
+  }
+  for (const [relative, width, height] of expectedImages.slice(1)) {
+    const stem = relative.split('/').pop().replace(/\.[^.]+$/, '');
+    const files = fs.readdirSync('static/images/responsive').filter(file => file.startsWith(stem + '-'));
+    assert(files.length, stem + ': responsive delivery variants exist');
+    for (const file of files) {
+      const meta = await sharp('static/images/responsive/' + file).metadata();
+      assert.strictEqual(meta.width * height, meta.height * width, file + ': exact original aspect ratio');
+      assert(meta.width < width, file + ': never upscale a thumbnail');
+      for (const template of homeTemplates) assert(fs.readFileSync(template, 'utf8').includes(file), template + ': responsive candidate is used');
+    }
+  }
+  for (const name of ['healim-logo-white', 'logo']) {
+    const original = await sharp('static/images/' + name + '.png').ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    const optimized = await sharp('static/images/responsive/' + name + '.webp').ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    assert.deepStrictEqual(optimized.info, original.info, name + ': retain the logo dimensions');
+    for (let pixel = 0; pixel < original.data.length; pixel += 4) {
+      assert.strictEqual(optimized.data[pixel + 3], original.data[pixel + 3], name + ': unchanged alpha');
+      if (original.data[pixel + 3]) for (let channel = 0; channel < 3; channel++) assert.strictEqual(optimized.data[pixel + channel], original.data[pixel + channel], name + ': lossless visible pixels');
+    }
+    assert(fs.statSync('static/images/responsive/' + name + '.webp').size < fs.statSync('static/images/' + name + '.png').size, name + ': actual byte reduction');
+  }
+  console.log('✅ Font delivery, responsive image ratios, and lossless logo pixels verified.');
+})().catch(error => { console.error(error); process.exitCode = 1; });

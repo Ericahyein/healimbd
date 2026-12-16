@@ -440,7 +440,7 @@ export async function onRequestGet(context) {
   ${structuredData ? `<script type="application/ld+json">${structuredData}</script>` : ''}
 
   <!-- Fonts (Pretendard & Outfit) -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -585,7 +585,7 @@ function renderNotFoundResponse(message) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>상담글을 찾을 수 없습니다 | 해아림한의원 분당점</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body class="inquiry-page-body">
