@@ -34,6 +34,12 @@
 {{ end }}
 {{ $canonical := .Permalink }}
 
+{{/* Preserve the typeface and artwork; prioritize only the home LCP image. */}}
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+{{ if $isHome }}
+<link rel="preload" as="image" href="{{ "images/healim_open_hand_hero.webp" | relURL }}" type="image/webp" fetchpriority="high">
+{{ end }}
+
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{ if $is404 }}

@@ -6,7 +6,7 @@
   {{ partial "head_seo.html" . }}
 
   <!-- Fonts (Pretendard & Outfit) -->
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -138,98 +138,98 @@
           <!-- Set 1 (8 Photos with distinct Korean descriptions) -->
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/healim-entrance.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/healim-entrance-960.webp" | relURL }} 960w, {{ "images/clinic/healim-entrance.webp" | relURL }} 1920w" sizes="(max-width: 768px) 301.66px, 408.13px" type="image/webp">
               <img src="{{ "images/clinic/healim-entrance.jpg" | relURL }}" alt="해아림한의원 분당점 입구 및 안내 데스크" class="clinic-stream-photo" loading="lazy" decoding="async" width="1920" height="1082">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-01.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-01-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-01-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-01.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-01.jpg" | relURL }}" alt="해아림한의원 분당점 아늑한 대기실 라운지" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-02.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-02-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-02-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-02.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-02.jpg" | relURL }}" alt="분당 해아림한의원 1인 정밀 진료실" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-03.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-03-450.webp" | relURL }} 450w, {{ "images/responsive/clinic-interior-03-675.webp" | relURL }} 675w, {{ "images/responsive/clinic-interior-03-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-03.webp" | relURL }} 1200w" sizes="(max-width: 768px) 127.50px, 172.50px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-03.jpg" | relURL }}" alt="두뇌 밸런스 훈련 및 뇌파 검사실" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="1600">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-04.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-04-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-04-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-04.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-04.jpg" | relURL }}" alt="프라이빗 집중 침구 치료실" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-consult.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-consult-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-consult-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-consult.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-consult.jpg" | relURL }}" alt="손지웅 대표원장 1:1 심층 진료 상담" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-pulse.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-pulse-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-pulse-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-pulse.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-pulse.jpg" | relURL }}" alt="맥진 및 자율신경계 정밀 진찰" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-acupuncture.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-acupuncture-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-acupuncture-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-acupuncture.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-acupuncture.jpg" | relURL }}" alt="두뇌 및 자율신경 안정 맞춤 침구 치료" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
           <!-- Set 2 (Decorative Duplication for Infinite Loop) -->
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/healim-entrance.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/healim-entrance-960.webp" | relURL }} 960w, {{ "images/clinic/healim-entrance.webp" | relURL }} 1920w" sizes="(max-width: 768px) 301.66px, 408.13px" type="image/webp">
               <img src="{{ "images/clinic/healim-entrance.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1920" height="1082">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-01.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-01-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-01-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-01.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-01.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-02.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-02-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-02-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-02.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-02.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-03.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-03-450.webp" | relURL }} 450w, {{ "images/responsive/clinic-interior-03-675.webp" | relURL }} 675w, {{ "images/responsive/clinic-interior-03-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-03.webp" | relURL }} 1200w" sizes="(max-width: 768px) 127.50px, 172.50px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-03.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="1600">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/clinic/clinic-interior-04.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/clinic-interior-04-600.webp" | relURL }} 600w, {{ "images/responsive/clinic-interior-04-900.webp" | relURL }} 900w, {{ "images/clinic/clinic-interior-04.webp" | relURL }} 1200w" sizes="(max-width: 768px) 301.78px, 408.28px" type="image/webp">
               <img src="{{ "images/clinic/clinic-interior-04.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1200" height="676">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-consult.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-consult-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-consult-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-consult.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-consult.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-pulse.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-pulse-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-pulse-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-pulse.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-pulse.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
           <div class="clinic-stream-item">
             <picture>
-              <source srcset="{{ "images/philosophy/philosophy-acupuncture.webp" | relURL }}" type="image/webp">
+              <source srcset="{{ "images/responsive/philosophy-acupuncture-512.webp" | relURL }} 512w, {{ "images/responsive/philosophy-acupuncture-768.webp" | relURL }} 768w, {{ "images/philosophy/philosophy-acupuncture.webp" | relURL }} 1024w" sizes="(max-width: 768px) 226.67px, 306.67px" type="image/webp">
               <img src="{{ "images/philosophy/philosophy-acupuncture.jpg" | relURL }}" alt="" aria-hidden="true" class="clinic-stream-photo" loading="lazy" decoding="async" width="1024" height="768">
             </picture>
           </div>
