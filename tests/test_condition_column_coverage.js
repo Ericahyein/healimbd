@@ -129,7 +129,10 @@ try {
     assert(article && article.author.name === '해아림한의원 의료 콘텐츠팀');
     assert(!article.reviewedBy && !article.contributor);
     assert(article.datePublished.startsWith('2026-09-22'));
-    assert.strictEqual(new Date(article.dateModified).getTime(), new Date(markdown.match(/^lastmod: (.+)$/m)[1]).getTime(), 'schema must reflect the latest substantive edit');
+    const modified = markdown.match(/^lastmod: (.+)$/m)[1].trim().replace(/^(['"])(.*)\1$/, '$2');
+    // Hugo interprets date-only front matter in Asia/Seoul.
+    const expected = Date.parse(/^\d{4}-\d{2}-\d{2}$/.test(modified) ? modified + 'T00:00:00+09:00' : modified);
+    assert.strictEqual(Date.parse(article.dateModified), expected, 'schema must reflect the latest substantive edit');
     assert(html.includes(`https://healimbd.com/blog/${slug}/`));
     for (const host of ['www.aad.org', 'www.bad.org.uk']) assert(html.includes(host));
   }
