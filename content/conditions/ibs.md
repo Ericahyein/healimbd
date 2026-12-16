@@ -5,9 +5,11 @@ seo_title_exact: true
 condition_name: "과민성대장증후군"
 column_categories: ["ibs"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "반복되는 복통·설사·변비·복부팽만과 식사·배변·긴장의 관계를 살펴봅니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사 3가지를 시행하고 기존 소화기 검사 결과와 진찰 내용을 함께 확인합니다."
 summary: "과민성대장증후군의 증상과 유형, 검사가 필요한 위험 신호 및 분당점의 치료 과정을 안내합니다."
 keywords: ["과민성대장증후군", "과민성대장증후군 치료", "신경성 복통", "만성 설사", "만성 변비", "분당 과민성대장증후군", "판교 과민성대장증후군", "성남 과민성대장증후군", "용인 과민성대장증후군", "경기광주 과민성대장증후군"]

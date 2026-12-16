@@ -6,9 +6,11 @@ condition_name: "어지럼증"
 condition_display_name: "어지럼증"
 column_categories: ["syncope"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "빙빙 도는 느낌·아찔함·휘청거림 등 어지럼증의 양상과 이석증·혈압 변화·미주신경성 실신 관련 진료 이력을 살펴봅니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사 3가지를 시행하고 증상 경과와 진찰 내용을 함께 확인합니다."
 summary: "어지럼증의 양상과 동반 증상, 먼저 평가가 필요한 신호 및 분당점의 한의 진료와 방문 준비를 안내합니다."
 keywords: ["어지럼증", "어지럼증 증상", "어지럼증 치료", "빙빙 도는 어지럼", "아찔함", "분당 어지럼증", "판교 어지럼증", "성남 어지럼증", "용인 어지럼증", "경기광주 어지럼증", "미주신경성 실신"]

@@ -35,7 +35,8 @@ for (const a of anchors) {
 const scripts = [...text.matchAll(/(<script\b[^>]*>)([\s\S]*?)<\/script>/g)];
 const graph = scripts.filter(m => attrs(m[1]).type === 'application/ld+json').flatMap(m => JSON.parse(m[2])['@graph'] || []);
 const page = graph.find(n => Array.isArray(n['@type']) && n['@type'].includes('MedicalWebPage'));
-assert(!page.reviewedBy && !page.lastReviewed, 'review completion remains unconfirmed');
+assert.strictEqual(page.reviewedBy['@id'], 'https://healimbd.com/#doctor-jiwoong-son');
+assert.strictEqual(page.lastReviewed, '2026-12-16', 'confirmed medical review date');
 const ticSource = fs.readFileSync(path.join(__dirname, '..', 'content/conditions/tic.md'), 'utf8');
 assert.strictEqual(page.dateModified, ticSource.match(/^lastmod: (\d{4}-\d{2}-\d{2})$/m)[1]);
 const faq = graph.find(n => n['@type'] === 'FAQPage');

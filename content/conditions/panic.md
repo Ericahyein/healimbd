@@ -5,9 +5,11 @@ seo_title_exact: true
 condition_name: "공황장애"
 column_categories: ["panic"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "갑작스러운 두근거림·과호흡·숨막힘과 반복되는 공황발작, 예기불안과 회피를 살펴봅니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사 3가지를 시행하고 증상 경과와 진찰 내용을 바탕으로 진료 방향을 안내합니다."
 summary: "공황발작과 공황장애의 차이, 주요 신체 증상, 응급 평가가 필요한 경우와 분당점의 검사·치료 과정을 안내합니다."
 keywords:

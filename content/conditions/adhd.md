@@ -5,9 +5,11 @@ seo_title_exact: true
 condition_name: "ADHD"
 column_categories: ["adhd"]
 date: 2026-09-28
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 author: "해아림한의원 분당점 의료 콘텐츠팀"
-medical_review_status: "source_based"
+medical_review_status: "reviewed"
+medical_reviewer: "손지웅 대표원장"
+medical_reviewed_at: "2026-12-16"
 description: "산만함·충동성·집중력 저하와 반복되는 실수로 어려움을 겪는 소아청소년과 성인을 진료합니다. 해아림한의원 분당점은 초진에 뇌기능검사·뇌인지검사·정서검사와 충동성·주의력 검사, 총 4가지를 시행하고 학습·업무·일상의 어려움을 함께 살핍니다."
 summary: "ADHD의 연령별 증상과 감별, 진료가 필요한 시점 및 분당점의 검사·치료 과정을 안내합니다."
 keywords: ["ADHD", "ADHD 증상", "ADHD 치료", "소아 ADHD", "성인 ADHD", "분당 ADHD", "판교 ADHD", "성남 ADHD", "용인 ADHD", "경기광주 ADHD"]

@@ -30,5 +30,5 @@
     </nav>
   </div>
 </div>
-{{ if and (not $isLocal) (not $isArea) }}<div class="condition-meta condition-editorial-byline">작성: {{ .Params.content_author | default .Params.author }}{{ if not .Lastmod.IsZero }} · 최종 수정: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006.01.02" }}</time>{{ end }}{{ if $review.confirmed }} · 의학적 검토: {{ $review.reviewer }} · 검토일: <time datetime="{{ $review.date }}">{{ $review.display_date }}</time>{{ end }}</div>{{ end }}
+{{ if and (not $isLocal) (not $isArea) }}<div class="condition-meta condition-editorial-byline">작성: {{ .Params.content_author | default .Params.author }}{{ if not .Lastmod.IsZero }} · 최종 수정: <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format "2006.01.02" }}</time>{{ end }}{{ if $review.confirmed }} · 의학적 검토: <a href="{{ "/philosophy/#doctor-jiwoong-son" | relURL }}">{{ $review.reviewer }}</a> · 검토일: <time datetime="{{ $review.date }}">{{ $review.display_date }}</time>{{ end }}</div>{{ end }}
 {{ end }}

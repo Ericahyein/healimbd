@@ -53,7 +53,12 @@ for (const [slug, expected] of Object.entries(structure)) {
   assert.strictEqual(faq.mainEntity.length,(mainContent.match(/<details\b/g)||[]).length-2,`${slug}: consolidated FAQ matches schema; preparation/sources are separate details, navigation disclosures are excluded`);
   for (const item of faq.mainEntity) assert(text.includes(item.name)&&text.includes(item.acceptedAnswer.text));
   const page = graph.find(n=>Array.isArray(n['@type'])&&n['@type'].includes('MedicalWebPage'));
-  assert(!page.reviewedBy&&!page.lastReviewed);
+  assert.strictEqual(page.reviewedBy['@id'], 'https://healimbd.com/#doctor-jiwoong-son');
+  assert.strictEqual(page.lastReviewed, '2026-12-16', `${slug}: confirmed medical review date`);
+  const doctor = graph.find(n=>n['@id']==='https://healimbd.com/#doctor-jiwoong-son');
+  assert.strictEqual(doctor.url, 'https://healimbd.com/philosophy/#doctor-jiwoong-son');
+  assert(anchors.some(a=>a.href==='/philosophy/#doctor-jiwoong-son'), `${slug}: visible reviewer profile link`);
+  assert(text.includes('의학적 검토:') && text.includes('2026.12.16') && !text.includes('의학적 검토 예정'), `${slug}: review state and date match the schema`);
   assert.strictEqual((text.match(/<h1\b/g)||[]).length,1);
   const bottom = text.match(/<section\b[^>]*id=(?:"condition-bottom-cta"|condition-bottom-cta)[^>]*>([\s\S]*?)<\/section>/g) || [];
   assert.strictEqual(bottom.length,1,`${slug}: one shared bottom consultation banner`);
