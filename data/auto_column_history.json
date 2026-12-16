@@ -1860,5 +1860,16 @@
     "topicAngle": "vocal-tic-social-response",
     "title": "[성남 틱장애] 음성틱 때문에 주변의 시선이 신경 쓰일 때 설명하는 방법",
     "slug": "seongnam-main-tic-vocal-tic-social-response"
+  },
+  {
+    "publishDate": "2026-12-16T20:42:30.100+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "autonomic",
+    "topicAngle": "autonomic-dry-mouth-with-gut-changes",
+    "title": "[경기광주 자율신경실조증] 입 마름과 배변 변화가 비슷한 시기에 시작됐을 때",
+    "slug": "gyeonggi-gwangju-autonomic-autonomic-dry-mouth-with-gut-changes"
   }
 ]
