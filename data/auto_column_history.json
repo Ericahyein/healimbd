@@ -1893,5 +1893,16 @@
     "topicAngle": "panic-public-speaking-no-judgment",
     "title": "[경기광주 공황장애] 발표 중 갑자기 숨이 찰 때 공황과 발표 불안을 어떻게 설명할까요",
     "slug": "gyeonggi-gwangju-panic-panic-public-speaking-no-judgment"
+  },
+  {
+    "publishDate": "2026-12-18T00:02:40.185+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "sleep",
+    "topicAngle": "sleep-bed-partner-movement",
+    "title": "[판교 불면증] 옆 사람의 움직임이나 소리 때문에 밤마다 잠이 깨는 경우",
+    "slug": "bundang-pangyo-sleep-sleep-bed-partner-movement"
   }
 ]
