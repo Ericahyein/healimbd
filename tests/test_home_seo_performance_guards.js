@@ -6,7 +6,7 @@ const head = fs.readFileSync('layouts/partials/head_seo.html', 'utf8');
 const map = fs.readFileSync('layouts/partials/naver_map.html', 'utf8');
 const adminModal = fs.readFileSync('layouts/partials/admin_case_modal.html', 'utf8');
 
-assert(home.includes('심층 치료'), 'Home description must use the approved 심층 치료 wording');
+assert(home.includes('description: "분당 정자역 3번 출구 도보 2분, 해아림한의원 분당점. 한방신경정신과 진료를 중심으로 틱장애, ADHD, 공황장애, 불면증, 자율신경실조증을 진료합니다. 손지웅 대표원장 진료, 월·수 야간진료."'), 'Home description must match the approved Bundang Jeongja clinic description');
 assert(!home.includes('근본 치료'), 'Stale 근본 치료 wording must not remain');
 
 assert(
