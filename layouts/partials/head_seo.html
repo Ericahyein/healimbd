@@ -138,10 +138,11 @@
   "@type" "MedicalClinic"
   "@id" $clinicId
   "name" site.Params.name
+  "description" site.Home.Params.description
   "url" "https://healimbd.com/"
   "logo" ("images/healim-symbol-logo.png" | absURL)
   "telephone" $info.phone
-  "medicalSpecialty" (slice "Psychiatric" "Pediatric")
+  "medicalSpecialty" (slice "https://schema.org/Psychiatric" "https://schema.org/Pediatric")
   "areaServed" (slice
     (dict "@type" "City" "name" "성남시")
     (dict "@type" "AdministrativeArea" "name" "성남시 분당구")
@@ -174,6 +175,42 @@
 }}
 {{ if fileExists "static/images/healim_open_hand_hero.png" }}
   {{ $clinic = merge $clinic (dict "image" ("images/healim_open_hand_hero.png" | absURL)) }}
+{{ end }}
+
+{{/* Explicitly list only the Korean medicine care services visible on the homepage. */}}
+{{ if $isHome }}
+  {{ $servicePages := slice
+    (dict "page" "/conditions/tic" "name" "틱장애·뚜렛증후군")
+    (dict "page" "/conditions/adhd" "name" "ADHD")
+    (dict "page" "/conditions/panic" "name" "공황장애")
+    (dict "page" "/conditions/anxiety" "name" "불안장애·공포증")
+    (dict "page" "/conditions/insomnia" "name" "수면·불면증")
+    (dict "page" "/conditions/autonomic" "name" "자율신경실조증")
+    (dict "page" "/conditions/hyperhidrosis" "name" "다한증")
+    (dict "page" "/conditions/ibs" "name" "과민성대장증후군")
+    (dict "page" "/conditions/syncope" "name" "어지럼증")
+  }}
+  {{ $serviceOffers := slice }}
+  {{ range $servicePages }}
+    {{ $serviceName := printf "%s 한의 진료" .name }}
+    {{ with site.GetPage .page }}
+      {{ $serviceOffers = $serviceOffers | append (dict
+        "@type" "Offer"
+        "itemOffered" (dict
+          "@type" "Service"
+          "name" $serviceName
+          "serviceType" "한의 진료"
+          "url" .Permalink
+          "provider" (dict "@id" $clinicId)
+        )
+      ) }}
+    {{ end }}
+  {{ end }}
+  {{ $clinic = merge $clinic (dict "hasOfferCatalog" (dict
+    "@type" "OfferCatalog"
+    "name" "해아림한의원 분당점 주요 진료과목"
+    "itemListElement" $serviceOffers
+  )) }}
 {{ end }}
 
 {{ $website := dict
@@ -212,6 +249,10 @@
   "breadcrumb" (dict "@id" $breadcrumbId)
   "inLanguage" "ko-KR"
 }}
+
+{{ if $isHome }}
+  {{ $webpage = merge $webpage (dict "mainEntity" (dict "@id" $clinicId)) }}
+{{ end }}
 
 {{/* Breadcrumbs */}}
 {{ $breadcrumbElements := slice }}
