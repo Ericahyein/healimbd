@@ -9,7 +9,7 @@ const adminModal = fs.readFileSync('layouts/partials/admin_case_modal.html', 'ut
 assert(home.includes('description: "분당 정자역 3번 출구 도보 2분, 해아림한의원 분당점. 한방신경정신과 진료를 중심으로 틱장애, ADHD, 공황장애, 불면증, 자율신경실조증을 진료합니다. 손지웅 대표원장 진료, 월·수 야간진료."'), 'Home description must match the approved Bundang Jeongja clinic description');
 assert(!home.includes('근본 치료'), 'Stale 근본 치료 wording must not remain');
 
-for (const template of ['layouts/home.html', 'layouts/index.html']) {
+for (const template of ['layouts/home.html', 'layouts/index.html', 'layouts/_default/home.html', 'layouts/_default/index.html']) {
   const markup = fs.readFileSync(template, 'utf8');
   assert(markup.includes('<span class="hero-title-chunk hero-highlight">한방신경정신과 진료</span>'), `${template} must use the approved home H1 specialty wording`);
   assert(!markup.includes('<span class="hero-title-chunk hero-highlight">신경정신과 한방 진료</span>'), `${template} must not retain the previous H1 wording`);
@@ -61,5 +61,15 @@ assert(
   /<p[^>]*id=["']preflight-card-title["']/.test(adminModal),
   'Admin preview title must preserve its styling hook as non-heading text'
 );
+
+// Verify the compiled homepage as well as the source templates when Hugo output is supplied.
+if (process.argv[2]) {
+  const html = fs.readFileSync(require('path').join(process.argv[2], 'index.html'), 'utf8');
+  const headings = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
+  assert.strictEqual(headings.length, 1, 'Compiled home must have exactly one H1');
+  const headingText = headings[0][1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  assert.strictEqual(headingText, '몸과 뇌, 마음을 함께 살피는 한방신경정신과 진료', 'Compiled home H1 must use the approved wording');
+  assert(html.includes('해아림한의원 분당점은 분당 정자역 3번 출구 도보 2분 거리에 위치한 한방신경정신과 진료 한의원입니다.'), 'Compiled home must contain the approved clinic introduction');
+}
 
 console.log('✅ Home SEO metadata and lazy map safeguards passed');
