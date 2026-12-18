@@ -10,8 +10,8 @@ assert(home.includes('심층 치료'), 'Home description must use the approved �
 assert(!home.includes('근본 치료'), 'Stale 근본 치료 wording must not remain');
 
 assert(
-  head.includes('해아림한의원 분당점 | 틱장애·ADHD·불면증·공황장애·자율신경실조증'),
-  'Home title must remain concise and locally relevant'
+  head.includes('해아림한의원 분당점 | 분당 정자역 한방신경정신과 진료 · 틱장애·ADHD·불면증·공황장애·자율신경실조증'),
+  'Home title must match the approved Bundang Jeongja clinic title'
 );
 assert(
   head.includes('static/images/healim_open_hand_hero.png') &&
