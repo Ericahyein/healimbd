@@ -15,8 +15,7 @@ for (const template of ['layouts/home.html', 'layouts/index.html']) {
   assert(!markup.includes('<span class="hero-title-chunk hero-highlight">신경정신과 한방 진료</span>'), `${template} must not retain the previous H1 wording`);
 }
 const clinicSummary = fs.readFileSync('layouts/partials/clinic_visit_summary.html', 'utf8');
-assert(clinicSummary.includes('{{ site.Params.name }}은 분당 정자역 3번 출구 도보 2분 거리에 위치한 한방신경정신과 진료 한의원입니다. 소아청소년과 성인의 틱장애, ADHD, 공황장애, 불안장애, 불면증, 자율신경실조증 등을 진료합니다. {{ $info.doctor }}이 뇌기능검사, 뇌인지검사, 정서검사와 한의학적 진찰을 바탕으로 개인별 진료 방향을 안내합니다.'), 'Home clinic summary must match the approved regional and clinical introduction');
-
+assert(clinicSummary.includes('{{ else if .IsHome }}\n      <p>{{ site.Params.name }}은 분당 정자역 3번 출구 도보 2분 거리에 위치한 한방신경정신과 진료 한의원입니다. 소아청소년과 성인의 틱장애, ADHD, 공황장애, 불안장애, 불면증, 자율신경실조증 등을 진료합니다. {{ $info.doctor }}이 뇌기능검사, 뇌인지검사, 정서검사와 한의학적 진찰을 바탕으로 개인별 진료 방향을 안내합니다.</p>'), 'Home clinic summary must match the approved regional and clinical introduction');
 
 assert(
   head.includes('해아림한의원 분당점 | 분당 정자역 한방신경정신과 진료 · 틱장애·ADHD·불면증·공황장애·자율신경실조증'),
