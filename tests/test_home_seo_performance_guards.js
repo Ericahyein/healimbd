@@ -70,6 +70,56 @@ if (process.argv[2]) {
   const headingText = headings[0][1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   assert.strictEqual(headingText, '몸과 뇌, 마음을 함께 살피는 한방신경정신과 진료', 'Compiled home H1 must use the approved wording');
   assert(html.includes('해아림한의원 분당점은 분당 정자역 3번 출구 도보 2분 거리에 위치한 한방신경정신과 진료 한의원입니다.'), 'Compiled home must contain the approved clinic introduction');
+
+  const readGraph = markup => {
+    const scripts = [...markup.matchAll(/<script\b[^>]*\btype=(?:"application\/ld\+json"|'application\/ld\+json'|application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/gi)];
+    const graphs = scripts.map(match => JSON.parse(match[1])).filter(data => Array.isArray(data['@graph']));
+    assert.strictEqual(graphs.length, 1, 'Expected one valid clinic structured data graph');
+    return graphs[0]['@graph'];
+  };
+  const graph = readGraph(html);
+  const clinicId = 'https://healimbd.com/#clinic';
+  const clinic = graph.find(node => node['@id'] === clinicId);
+  const webpage = graph.find(node => node['@id'] === 'https://healimbd.com/#webpage');
+  assert.strictEqual(clinic['@type'], 'MedicalClinic');
+  assert.strictEqual(clinic.name, '해아림한의원 분당점');
+  assert.strictEqual(clinic.description, webpage.description, 'Clinic and approved home descriptions must agree');
+  assert(clinic.description.includes('분당 정자역') && clinic.description.includes('한방신경정신과') && clinic.description.includes('자율신경실조증'));
+  assert.deepStrictEqual(clinic.medicalSpecialty, ['https://schema.org/Psychiatric', 'https://schema.org/Pediatric']);
+  assert.deepStrictEqual(webpage.mainEntity, { '@id': clinicId });
+  const doctor = graph.find(node => node['@id'] === 'https://healimbd.com/#doctor-jiwoong-son');
+  assert.deepStrictEqual(doctor.worksFor, { '@id': clinicId });
+  assert.strictEqual(doctor.hasCredential.name, '한의사 면허');
+  assert.strictEqual(clinic.telephone, '031-716-8575');
+  assert.strictEqual(clinic.sameAs.length, 5);
+  const catalog = clinic.hasOfferCatalog;
+  assert.strictEqual(catalog['@type'], 'OfferCatalog');
+  const expectedServices = [
+    ['tic', '틱장애·뚜렛증후군'], ['adhd', 'ADHD'], ['panic', '공황장애'],
+    ['anxiety', '불안장애·공포증'], ['insomnia', '수면·불면증'], ['autonomic', '자율신경실조증'],
+    ['hyperhidrosis', '다한증'], ['ibs', '과민성대장증후군'], ['syncope', '어지럼증']
+  ];
+  assert.strictEqual(catalog.itemListElement.length, expectedServices.length, 'Only the nine visible home services may be listed');
+  for (const [slug, name] of expectedServices) {
+    const url = 'https://healimbd.com/conditions/' + slug + '/';
+    const offer = catalog.itemListElement.find(item => item.itemOffered.url === url);
+    assert(offer && offer['@type'] === 'Offer', 'Missing offer for ' + slug);
+    const service = offer.itemOffered;
+    assert.strictEqual(service['@type'], 'Service');
+    assert.strictEqual(service.name, name + ' 한의 진료');
+    assert.strictEqual(service.serviceType, '한의 진료');
+    assert.deepStrictEqual(service.provider, { '@id': clinicId });
+    assert(!('price' in offer), 'No unverified prices should be published');
+    assert(fs.existsSync(require('path').join(process.argv[2], 'conditions', slug, 'index.html')), 'Service URL must exist in the compiled site: ' + slug);
+    assert(new RegExp('href=(?:"|\\x27)?(?:https://healimbd\\.com)?/conditions/' + slug + '/').test(html), 'Service must have an actual visible homepage link: ' + slug);
+  }
+  const conditionHtml = fs.readFileSync(require('path').join(process.argv[2], 'conditions', 'tic', 'index.html'), 'utf8');
+  const conditionGraph = readGraph(conditionHtml);
+  const conditionClinic = conditionGraph.find(node => node['@id'] === clinicId);
+  const conditionWebpage = conditionGraph.find(node => Array.isArray(node['@type']) && node['@type'].includes('MedicalWebPage'));
+  assert.strictEqual(conditionClinic.description, clinic.description, 'Clinic identity and description must stay consistent across pages');
+  assert(!('hasOfferCatalog' in conditionClinic), 'The home-only catalog must not be repeated on condition pages');
+  assert(conditionWebpage && conditionWebpage.about, 'Existing condition page medical schema must remain intact');
 }
 
 console.log('✅ Home SEO metadata and lazy map safeguards passed');
