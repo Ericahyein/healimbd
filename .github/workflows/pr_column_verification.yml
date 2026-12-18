@@ -117,6 +117,9 @@ jobs:
       - name: Validate Hugo Static Site Build
         run: hugo --minify -d public
 
+      - name: Verify Compiled Home SEO and Visible Copy
+        run: node tests/test_home_seo_performance_guards.js public
+
       - name: Verify Inquiry Detail Authentication and Replies
         run: |
           node tests/test_inquiry_detail_auth.js
