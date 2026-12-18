@@ -1904,5 +1904,16 @@
     "topicAngle": "sleep-bed-partner-movement",
     "title": "[판교 불면증] 옆 사람의 움직임이나 소리 때문에 밤마다 잠이 깨는 경우",
     "slug": "bundang-pangyo-sleep-sleep-bed-partner-movement"
+  },
+  {
+    "publishDate": "2026-12-18T14:07:24.095+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "syncope",
+    "topicAngle": "syncope-family-history-before-visit",
+    "title": "[용인 미주신경성 실신] 쓰러진 순간의 양상과 가족의 심장질환 이력이 진료 방향을 가르는 이유",
+    "slug": "yongin-main-syncope-syncope-family-history-before-visit"
   }
 ]
