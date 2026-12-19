@@ -1915,5 +1915,16 @@
     "topicAngle": "syncope-family-history-before-visit",
     "title": "[용인 미주신경성 실신] 쓰러진 순간의 양상과 가족의 심장질환 이력이 진료 방향을 가르는 이유",
     "slug": "yongin-main-syncope-syncope-family-history-before-visit"
+  },
+  {
+    "publishDate": "2026-12-19T13:58:02.706+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "ibs",
+    "topicAngle": "bowel-frequency-meaning",
+    "title": "[판교 과민성대장증후군] 배변 횟수가 많거나 적으면 모두 과민성대장증후군인가요",
+    "slug": "bundang-pangyo-ibs-bowel-frequency-meaning"
   }
 ]
