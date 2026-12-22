@@ -1981,5 +1981,16 @@
     "topicAngle": "adhd-reading-retention",
     "title": "[성남 ADHD] 책을 읽는데 줄을 놓치고 앞 내용이 기억나지 않을 때",
     "slug": "seongnam-main-adhd-adhd-reading-retention"
+  },
+  {
+    "publishDate": "2026-12-22T15:35:44.334+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "sleep",
+    "topicAngle": "sleep-pain-awakening-pattern",
+    "title": "[경기광주 불면증] 잠을 깨운 통증일까, 깬 뒤 알아차린 통증일까? 자세와 부위부터 기록해보세요",
+    "slug": "gyeonggi-gwangju-sleep-sleep-pain-awakening-pattern"
   }
 ]
