@@ -1992,5 +1992,16 @@
     "topicAngle": "sleep-pain-awakening-pattern",
     "title": "[경기광주 불면증] 잠을 깨운 통증일까, 깬 뒤 알아차린 통증일까? 자세와 부위부터 기록해보세요",
     "slug": "gyeonggi-gwangju-sleep-sleep-pain-awakening-pattern"
+  },
+  {
+    "publishDate": "2026-12-23T00:47:49.296+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "tic",
+    "topicAngle": "tic-vocal-versus-language-repetition",
+    "title": "[판교 틱장애] 같은 말이나 소리를 반복하는 아이에게서 무엇을 살펴볼까요",
+    "slug": "bundang-pangyo-tic-tic-vocal-versus-language-repetition"
   }
 ]
