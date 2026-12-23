@@ -2014,5 +2014,16 @@
     "topicAngle": "anxiety-sharing-worry-with-family",
     "title": "[용인 불안장애] 걱정이 오래 이어질 때 가족에게 어떻게 설명하면 좋을까요",
     "slug": "yongin-main-anxiety-anxiety-sharing-worry-with-family"
+  },
+  {
+    "publishDate": "2026-12-24T00:43:41.574+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "syncope",
+    "topicAngle": "syncope-workplace-recovery-plan",
+    "title": "[성남 미주신경성 실신] 실신을 겪은 뒤 현장 업무로 돌아가기 전에 확인할 점",
+    "slug": "seongnam-main-syncope-syncope-workplace-recovery-plan"
   }
 ]
