@@ -2036,5 +2036,16 @@
     "topicAngle": "autonomic-heart-rate-wearable-context",
     "title": "[용인 자율신경실조증] 스마트워치 심박수와 몸에서 느끼는 두근거림이 다를 때",
     "slug": "yongin-main-autonomic-autonomic-heart-rate-wearable-context"
+  },
+  {
+    "publishDate": "2026-12-25T00:38:35.788+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "hyperhidrosis",
+    "topicAngle": "sweating-sock-shoe-choices",
+    "title": "[성남 다한증] 발에 땀이 많을 때 양말과 신발을 어떻게 고를까요",
+    "slug": "seongnam-main-hyperhidrosis-sweating-sock-shoe-choices"
   }
 ]
