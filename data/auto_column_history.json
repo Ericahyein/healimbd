@@ -2025,5 +2025,16 @@
     "topicAngle": "syncope-workplace-recovery-plan",
     "title": "[성남 미주신경성 실신] 실신을 겪은 뒤 현장 업무로 돌아가기 전에 확인할 점",
     "slug": "seongnam-main-syncope-syncope-workplace-recovery-plan"
+  },
+  {
+    "publishDate": "2026-12-24T14:56:27.860+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "autonomic",
+    "topicAngle": "autonomic-heart-rate-wearable-context",
+    "title": "[용인 자율신경실조증] 스마트워치 심박수와 몸에서 느끼는 두근거림이 다를 때",
+    "slug": "yongin-main-autonomic-autonomic-heart-rate-wearable-context"
   }
 ]
