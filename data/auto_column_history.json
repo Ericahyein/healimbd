@@ -2069,5 +2069,16 @@
     "topicAngle": "anxiety-restlessness-on-days-off",
     "title": "[분당 불안장애] 쉬는 날에도 안절부절못해 쉬기 어려울 때",
     "slug": "seongnam-bundang-anxiety-anxiety-restlessness-on-days-off"
+  },
+  {
+    "publishDate": "2026-12-26T14:42:39.904+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "adhd",
+    "topicAngle": "adhd-adult-household-paperwork",
+    "title": "[경기광주 ADHD] 받은 서류를 확인하고도 납부와 신청까지 연결되지 않는 이유",
+    "slug": "gyeonggi-gwangju-adhd-adhd-adult-household-paperwork"
   }
 ]
