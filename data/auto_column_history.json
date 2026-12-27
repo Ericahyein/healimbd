@@ -2091,5 +2091,16 @@
     "topicAngle": "autonomic-daytime-rest-temperature",
     "title": "[판교 자율신경실조증] 실내에서 가만히 있어도 몸의 온도감이 크게 달라질 때",
     "slug": "bundang-pangyo-autonomic-autonomic-daytime-rest-temperature"
+  },
+  {
+    "publishDate": "2026-12-28T00:18:01.357+09:00",
+    "geoId": "seongnam-main",
+    "displayRegion": "성남",
+    "parentRegion": "성남",
+    "regionType": "city",
+    "disease": "sleep",
+    "topicAngle": "sleep-enough-hours-unrefreshed",
+    "title": "[성남 불면증] 충분히 잔 것 같은데 아침마다 개운하지 않을 때",
+    "slug": "seongnam-main-sleep-sleep-enough-hours-unrefreshed"
   }
 ]
