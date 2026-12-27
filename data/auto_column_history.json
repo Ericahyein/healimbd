@@ -2080,5 +2080,16 @@
     "topicAngle": "adhd-adult-household-paperwork",
     "title": "[경기광주 ADHD] 받은 서류를 확인하고도 납부와 신청까지 연결되지 않는 이유",
     "slug": "gyeonggi-gwangju-adhd-adhd-adult-household-paperwork"
+  },
+  {
+    "publishDate": "2026-12-27T14:32:32.021+09:00",
+    "geoId": "bundang-pangyo",
+    "displayRegion": "판교",
+    "parentRegion": "성남",
+    "regionType": "selected_local_area",
+    "disease": "autonomic",
+    "topicAngle": "autonomic-daytime-rest-temperature",
+    "title": "[판교 자율신경실조증] 실내에서 가만히 있어도 몸의 온도감이 크게 달라질 때",
+    "slug": "bundang-pangyo-autonomic-autonomic-daytime-rest-temperature"
   }
 ]
