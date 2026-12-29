@@ -2124,5 +2124,16 @@
     "topicAngle": "anxiety-money-worry-daily-life",
     "title": "[판교 불안장애] 생활비 걱정이 하루 대부분을 차지할 때 무엇을 살펴볼까요",
     "slug": "bundang-pangyo-anxiety-anxiety-money-worry-daily-life"
+  },
+  {
+    "publishDate": "2026-12-29T15:58:37.630+09:00",
+    "geoId": "yongin-main",
+    "displayRegion": "용인",
+    "parentRegion": "용인",
+    "regionType": "city",
+    "disease": "tic",
+    "topicAngle": "tic-mouth-jaw-movements",
+    "title": "[용인 틱장애] 입을 벌리거나 턱을 움직이는 행동이 반복될 때",
+    "slug": "yongin-main-tic-tic-mouth-jaw-movements"
   }
 ]
