@@ -2135,5 +2135,16 @@
     "topicAngle": "tic-mouth-jaw-movements",
     "title": "[용인 틱장애] 입을 벌리거나 턱을 움직이는 행동이 반복될 때",
     "slug": "yongin-main-tic-tic-mouth-jaw-movements"
+  },
+  {
+    "publishDate": "2026-12-31T15:03:05.665+09:00",
+    "geoId": "gyeonggi-gwangju",
+    "displayRegion": "경기광주",
+    "parentRegion": "경기광주",
+    "regionType": "city",
+    "disease": "syncope",
+    "topicAngle": "heat-long-standing",
+    "title": "[경기광주 미주신경성 실신] 열기와 탈수 뒤 눈앞이 캄캄해진다면, 반복 증상은 어떻게 구분할까요",
+    "slug": "gyeonggi-gwangju-syncope-heat-long-standing"
   }
 ]
